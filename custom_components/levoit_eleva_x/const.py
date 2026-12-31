@@ -8,7 +8,7 @@
 DOMAIN = "levoit_eleva_x"
 APP_NAME = "Levoit Eleva X"
 DEFAULT_ENTRY_TITLE = "VeSync Cloud"
-VERSION = "0.9.18"
+VERSION = "1.0.0"
 CONF_CLIENT_NAME = "client_name"
 CONF_CONFIRMATION_TIMEOUT = "confirmation_timeout"
 DEFAULT_CONFIRMATION_TIMEOUT = 240
@@ -67,9 +67,8 @@ MARKER_CHANGES = (
     "other",
 )
 
-# Public issue form for mapping reports; None until the repository is public. The
-# mapping step shows the link only when this is set.
-GITHUB_NEW_ISSUE_URL = None
+# Public issue form for mapping reports. The mapping step shows the link only when this is set.
+GITHUB_NEW_ISSUE_URL = f"https://github.com/{GITHUB_REPOSITORY}/issues/new?template=mapping.yml"
 # The worst case of one function is mapping_session.MAX_FUNCTION_MINUTES.
 MAPPING_READS_PER_MINUTE = 4
 MAPPING_CUSTOM_NAME_MAX = 60

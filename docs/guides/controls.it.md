@@ -63,3 +63,12 @@ Ogni valore PM ha anche un sensore a parole: **PM 1.0 · Qualità**, **PM 2.5 ·
 | PM 1.0 | 0–4 | 5–42 | 43–76 | ≥77 |
 | PM 2.5 | 0–5 | 6–50 | 51–90 | ≥91 |
 | PM 10 | 0–15 | 16–120 | 121–195 | ≥196 |
+
+## Prefiltro, luce e firmware
+
+Questi sensori compaiono solo se il purificatore o VeSync comunica il valore. **Giorni residui filtro**, **Luce nella stanza** e **Firmware** sono stati provati sull’Eleva 300X (EU). L’app non mostra **Vita residua prefiltro**, quindi non è stato possibile confrontarla.
+
+- **Vita residua prefiltro** (Eleva): la percentuale rimasta prima che il prefiltro richieda attenzione, secondo il calcolo di VeSync.
+- **Giorni residui filtro** (Eleva): i giorni di utilizzo che restano secondo la stima di VeSync. Il numero cala con l’uso, non di uno ogni giorno.
+- **Luce nella stanza** (Eleva, EverestAir e Vital): «Luce rilevata» quando il purificatore vede luce nella stanza, «Nessuna luce» quando la stanza è buia. Se **Rilevamento luce** è spento, il valore è sconosciuto, perché il purificatore non lo aggiorna più. Un cambiamento può richiedere qualche minuto per comparire e una luce accesa solo per pochi minuti può sfuggire. Sull’EverestAir provato questo sensore ha sempre indicato «Luce rilevata», anche al buio: su quel modello non farci affidamento.
+- **Firmware**: ti avvisa quando VeSync offre un firmware più recente per il purificatore. Se il purificatore ha due firmware, la versione del secondo è tra parentesi, come nell’app. Non installa nulla: aggiorna il purificatore nell’app VeSync. Dopo l’aggiornamento l’avviso può restare fino a un giorno.

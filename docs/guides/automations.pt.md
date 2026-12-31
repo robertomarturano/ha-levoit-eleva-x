@@ -83,7 +83,7 @@ actions:
       value: 120
 ```
 
-**Aviso quando o filtro está quase esgotado** (nos modelos que não são Eleva, o sensor é `sensor.purifier_filter_life`):
+**Aviso quando o filtro está quase esgotado** (nos modelos que não são Eleva, o sensor é `sensor.purifier_filter_life`; para o pré-filtro do Eleva, use `sensor.purifier_pre_filter_life`):
 
 ```yaml
 alias: Filtro quase esgotado

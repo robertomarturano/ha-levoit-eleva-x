@@ -76,7 +76,7 @@ Se vuoi aiutare, manda una segnalazione. Scrivi anche quando una funzione va ben
 3. **Leggi il file prima di condividerlo.** Non contiene password, dati dell’account o identificativi dei dispositivi, ma Home Assistant aggiunge informazioni sue, come il fuso orario e l’elenco dei componenti personalizzati.
 4. Aggiungi il codice del modello, che cosa hai premuto e che cosa hanno mostrato l’app e il purificatore.
 
-Poi apri una segnalazione con uno dei [moduli del progetto](https://github.com/robertomarturano/ha-levoit-eleva-x/issues/new/choose). La pagina è pubblica: allega solo un file che hai letto.
+Poi apri una segnalazione con uno dei [moduli del progetto](https://github.com/robertomarturano/ha-levoit-eleva-x/issues/new/choose). La pagina è pubblica: allega solo file che hai letto.
 
 ## Versioni di Home Assistant
 

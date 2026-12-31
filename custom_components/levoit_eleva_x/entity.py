@@ -35,6 +35,14 @@ def is_registered(hass, platform, unique_id) -> bool:
 
 
 @callback
+def is_reported(hass, platform, device, field, unique_id) -> bool:
+    """Reported now, or already the user's and readable on this purifier."""
+    return state_value(device, field) is not None or (
+        hasattr(device.state, field) and is_registered(hass, platform, unique_id)
+    )
+
+
+@callback
 def setup_discovery(entry, async_add_entities, factory):
     coordinator = entry.runtime_data
     seen = set()

@@ -23,6 +23,7 @@ from mashumaro.exceptions import InvalidFieldValue, MissingField
 from pyvesync import VeSync
 from pyvesync.base_devices import VeSyncPurifier
 from pyvesync.const import ConnectionStatus, DeviceStatus
+from pyvesync.models.vesync_models import RequestFirmwareModel
 from pyvesync.utils.errors import (
     ErrorTypes,
     VeSyncAPIResponseError,
@@ -32,6 +33,7 @@ from pyvesync.utils.errors import (
     VeSyncServerError,
     VeSyncTokenError,
 )
+from pyvesync.utils.helpers import Helpers
 
 from .const import CLOUD_ERROR_GRACE
 from .eleva import (
@@ -52,6 +54,8 @@ from .pet_purifier import SettingsUnknownError
 from .state_sync import FIELD_ENTITIES, CommandStateTracker, WrittenSettings
 from .unknown import UnknownPurifier
 from .vesync.commands import MissingSettings, MissingTimes
+from .vesync.firmware import ENDPOINT as FIRMWARE_ENDPOINT
+from .vesync.firmware import Firmware, describe_answer, parse_firmware
 from .vesync.models import get_model
 
 _LOGGER = logging.getLogger(__name__)
@@ -67,6 +71,7 @@ QUIET_KIND = "quietPeriod.modeIdx"  # status path
 AUTH_ERRORS = (VeSyncLoginError, VeSyncTokenError)
 NETWORK_ERRORS = (VeSyncError, ClientError, TimeoutError)
 LIST_TIMEOUT = 30
+FIRMWARE_TIMEOUT = 10  # a command waits for this request
 
 filter_library_log()
 
@@ -77,6 +82,10 @@ class AuthenticationError(Exception):
 
 class ConnectionError(Exception):
     """Cloud request failed (no raw payload attached)."""
+
+
+class RequestRefused(ConnectionError):
+    """The cloud answered no, or something else, to a request for information."""
 
 
 class CommandError(Exception):
@@ -234,6 +243,7 @@ class PurifierClient:
         # First failed status read of a purifier still shown online.
         self._failing_since = {}
         self.held_status_reads = {"episodes": 0, "last": None}  # for the diagnostics
+        self.firmware_answer = None  # how much was in the last one, for the diagnostics
         # Unknown purifiers awaiting admission: last failed read, retried at the status interval.
         self._admission_tries = {}
         self.lock = asyncio.Lock()
@@ -602,6 +612,42 @@ class PurifierClient:
                 raise RateLimited("VeSync rate limit reached") from None
             except NETWORK_ERRORS as err:
                 raise ConnectionError(type(err).__name__) from None
+
+    async def read_firmware(self, keys) -> dict[str, Firmware]:
+        """Firmware versions of these purifiers, by key: one request for all of them.
+
+        It never asks for the credentials: a refused session is left to the next refresh. Nor
+        does a limit start the pause of the client, which would take every purifier away: if the
+        whole account is limited, the next refresh is told so by itself.
+        """
+        async with self.lock:
+            self._check_cooldown()
+            self._check_signed_in()
+            by_cid = {}
+            for key in keys:
+                if key in self.readings:
+                    by_cid.setdefault(self.readings[key].device.cid, []).append(key)
+            account = Helpers.get_manager_attributes(
+                self.manager, ("accountID", "timeZone", "token", "userCountryCode")
+            )
+            request = RequestFirmwareModel(**account, cidList=list(by_cid))
+            try:
+                async with asyncio.timeout(FIRMWARE_TIMEOUT):
+                    answer, _ = await self.manager.async_call_api(
+                        FIRMWARE_ENDPOINT, "post", json_object=request
+                    )
+            except AUTH_ERRORS:
+                self._login_due = True
+                raise AuthenticationError from None
+            except VeSyncRateLimitError:
+                raise RateLimited("firmware request limited") from None
+            except NETWORK_ERRORS as err:
+                raise ConnectionError(type(err).__name__) from None
+        found = parse_firmware(answer)
+        self.firmware_answer = describe_answer(answer)
+        if found is None:
+            raise RequestRefused("firmware request refused")
+        return {key: found[cid] for cid, keys in by_cid.items() if cid in found for key in keys}
 
     def _admission_due(self, key):
         last = self._admission_tries.get(key)

@@ -313,6 +313,12 @@
       "mapping_status": {
         "default": "mdi:map-marker-path"
       },
+      "filter_remaining_days": {
+        "default": "mdi:calendar-clock"
+      },
+      "pre_filter_life": {
+        "default": "mdi:air-filter"
+      },
       "air_quality_level_lang_en": {
         "default": "mdi:air-filter"
       },
@@ -606,6 +612,48 @@
       },
       "mapping_status_lang_pt": {
         "default": "mdi:map-marker-path"
+      },
+      "filter_remaining_days_lang_en": {
+        "default": "mdi:calendar-clock"
+      },
+      "filter_remaining_days_lang_it": {
+        "default": "mdi:calendar-clock"
+      },
+      "filter_remaining_days_lang_es": {
+        "default": "mdi:calendar-clock"
+      },
+      "filter_remaining_days_lang_fr": {
+        "default": "mdi:calendar-clock"
+      },
+      "filter_remaining_days_lang_de": {
+        "default": "mdi:calendar-clock"
+      },
+      "filter_remaining_days_lang_nl": {
+        "default": "mdi:calendar-clock"
+      },
+      "filter_remaining_days_lang_pt": {
+        "default": "mdi:calendar-clock"
+      },
+      "pre_filter_life_lang_en": {
+        "default": "mdi:air-filter"
+      },
+      "pre_filter_life_lang_it": {
+        "default": "mdi:air-filter"
+      },
+      "pre_filter_life_lang_es": {
+        "default": "mdi:air-filter"
+      },
+      "pre_filter_life_lang_fr": {
+        "default": "mdi:air-filter"
+      },
+      "pre_filter_life_lang_de": {
+        "default": "mdi:air-filter"
+      },
+      "pre_filter_life_lang_nl": {
+        "default": "mdi:air-filter"
+      },
+      "pre_filter_life_lang_pt": {
+        "default": "mdi:air-filter"
       }
     },
     "switch": {
@@ -830,6 +878,9 @@
       "release_check": {
         "default": "mdi:update"
       },
+      "firmware": {
+        "default": "mdi:chip"
+      },
       "release_check_lang_en": {
         "default": "mdi:update"
       },
@@ -850,6 +901,77 @@
       },
       "release_check_lang_pt": {
         "default": "mdi:update"
+      },
+      "firmware_lang_en": {
+        "default": "mdi:chip"
+      },
+      "firmware_lang_it": {
+        "default": "mdi:chip"
+      },
+      "firmware_lang_es": {
+        "default": "mdi:chip"
+      },
+      "firmware_lang_fr": {
+        "default": "mdi:chip"
+      },
+      "firmware_lang_de": {
+        "default": "mdi:chip"
+      },
+      "firmware_lang_nl": {
+        "default": "mdi:chip"
+      },
+      "firmware_lang_pt": {
+        "default": "mdi:chip"
+      }
+    },
+    "binary_sensor": {
+      "ambient_light": {
+        "default": "mdi:brightness-5",
+        "state": {
+          "off": "mdi:brightness-2"
+        }
+      },
+      "ambient_light_lang_en": {
+        "default": "mdi:brightness-5",
+        "state": {
+          "off": "mdi:brightness-2"
+        }
+      },
+      "ambient_light_lang_it": {
+        "default": "mdi:brightness-5",
+        "state": {
+          "off": "mdi:brightness-2"
+        }
+      },
+      "ambient_light_lang_es": {
+        "default": "mdi:brightness-5",
+        "state": {
+          "off": "mdi:brightness-2"
+        }
+      },
+      "ambient_light_lang_fr": {
+        "default": "mdi:brightness-5",
+        "state": {
+          "off": "mdi:brightness-2"
+        }
+      },
+      "ambient_light_lang_de": {
+        "default": "mdi:brightness-5",
+        "state": {
+          "off": "mdi:brightness-2"
+        }
+      },
+      "ambient_light_lang_nl": {
+        "default": "mdi:brightness-5",
+        "state": {
+          "off": "mdi:brightness-2"
+        }
+      },
+      "ambient_light_lang_pt": {
+        "default": "mdi:brightness-5",
+        "state": {
+          "off": "mdi:brightness-2"
+        }
       }
     }
   }

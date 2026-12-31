@@ -5,6 +5,7 @@
 
 """Allowlisted diagnostics: no credentials, identifiers, names or raw payloads."""
 
+from dataclasses import asdict
 from importlib.metadata import version
 
 from homeassistant.helpers import device_registry as dr
@@ -75,6 +76,13 @@ async def async_get_config_entry_diagnostics(hass, entry: PurifierConfigEntry):
             "device_list": dict(coordinator.held_list_reads),
             "status": dict(coordinator.client.held_status_reads),
         },
+        "firmware_check": {
+            "outcome": coordinator.firmware.outcome,
+            "last": coordinator.firmware.last.isoformat(timespec="seconds")
+            if coordinator.firmware.last
+            else None,
+            "answer": coordinator.firmware.answer,
+        },
         "registry": {
             "device_count": len(registered_devices),
             "entity_count": len(registered_entities),
@@ -124,6 +132,10 @@ async def async_get_config_entry_diagnostics(hass, entry: PurifierConfigEntry):
                 "details_power": getattr(r.device, "last_details_power", None),
                 "modes": list(r.device.modes),
                 "fan_levels": list(r.device.fan_levels),
+                "firmware": {"parts": [asdict(part) for part in firmware.parts]}
+                if (firmware := coordinator.firmware.versions.get(device_key(r.device)))
+                else None,
+                "room_lit": getattr(r.device, "room_lit", None),
                 "reported_sensors": [
                     s for s in SENSORS if getattr(r.device.state, s, None) is not None
                 ],

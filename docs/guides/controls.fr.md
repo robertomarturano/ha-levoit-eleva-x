@@ -63,3 +63,12 @@ Chaque valeur PM a aussi un capteur qui l’exprime en mots : **PM 1.0 · Quali
 | PM 1.0 | 0–4 | 5–42 | 43–76 | ≥77 |
 | PM 2.5 | 0–5 | 6–50 | 51–90 | ≥91 |
 | PM 10 | 0–15 | 16–120 | 121–195 | ≥196 |
+
+## Préfiltre, lumière et micrologiciel
+
+Ces capteurs n’apparaissent que si le purificateur ou VeSync communique la valeur. **Jours restants du filtre**, **Lumière ambiante** et **Firmware** ont été essayés sur l’Eleva 300X (EU). L’application n’affiche pas **Durée de vie du préfiltre** : la comparaison n’a pas été possible.
+
+- **Durée de vie du préfiltre** (Eleva) : le pourcentage restant avant que le préfiltre demande votre attention, selon le calcul de VeSync.
+- **Jours restants du filtre** (Eleva) : les jours d’utilisation restants selon l’estimation de VeSync. Le nombre baisse avec l’utilisation, et non d’une unité par jour.
+- **Lumière ambiante** (Eleva, EverestAir et Vital) : « Lumière détectée » quand le purificateur voit de la lumière dans la pièce, « Pas de lumière » quand la pièce est sombre. Si **Détection de lumière** est désactivée, la valeur est inconnue, car le purificateur ne l’actualise plus. Un changement peut mettre quelques minutes à apparaître, et une lumière allumée quelques minutes seulement peut passer inaperçue. Sur l’EverestAir essayé, ce capteur a toujours indiqué « Lumière détectée », même dans le noir : ne vous y fiez pas sur ce modèle.
+- **Firmware** : vous signale que VeSync propose un micrologiciel plus récent pour le purificateur. Si le purificateur a deux micrologiciels, la version du second est entre parenthèses, comme dans l’application. Rien n’est installé : mettez le purificateur à jour dans l’application VeSync. Après la mise à jour, la notification peut rester affichée jusqu’à un jour.

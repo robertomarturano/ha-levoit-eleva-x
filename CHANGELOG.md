@@ -1,6 +1,25 @@
 # Changelog
 
-What changed for those who use the integration. No version has been published yet. A number such as BUG-062 is the one of the corrected defect.
+What changed for those who use the integration. A number such as BUG-062 is the one of the corrected defect.
+
+## 1.0.0
+
+The first published version: [what it does, models and limits](docs/releases/1.0.0.md).
+
+- **Firmware notice:** its own icon in place of the logo of the integration.
+- **Function mapping:** the page has the link to the form on GitHub, to send the log of a mapping.
+
+## 0.9.20
+
+- **Firmware notice:** a purifier can have two firmwares, and an update of the second one was not told. Now it is, and both versions are shown as in the VeSync app, for example 1.0.08 (1.0.10). (BUG-080)
+- The diagnostics say which firmware versions VeSync gave for each part of the purifier.
+
+## 0.9.19
+
+- **New sensors on the Eleva:** pre-filter life and filter days remaining, as VeSync counts them.
+- **New sensor on the Eleva, EverestAir and Vital:** ambient light, on when the purifier sees light in the room. It is unknown while light detection is off.
+- **Firmware notice:** once a day the integration asks VeSync whether a purifier has a newer firmware. It installs nothing.
+- Documentation and sign-in form: two-step verification is not supported; what happens if you also use the official VeSync integration.
 
 ## 0.9.18
 

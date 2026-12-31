@@ -83,7 +83,7 @@ actions:
       value: 120
 ```
 
-**Notice when the filter is almost used up** (on models other than the Eleva the sensor is `sensor.purifier_filter_life`):
+**Notice when the filter is almost used up** (on models other than the Eleva the sensor is `sensor.purifier_filter_life`; for the pre-filter of the Eleva use `sensor.purifier_pre_filter_life`):
 
 ```yaml
 alias: Filter almost used up

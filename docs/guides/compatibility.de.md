@@ -76,7 +76,7 @@ Wenn Sie helfen möchten, senden Sie einen Bericht. Melden Sie auch, wenn eine F
 3. **Lesen Sie die Datei, bevor Sie sie weitergeben.** Sie enthält keine Passwörter, Kontodaten oder Gerätekennungen, aber Home Assistant fügt eigene Angaben hinzu, etwa die Zeitzone und die Liste der benutzerdefinierten Komponenten.
 4. Schreiben Sie den Modellcode dazu, was Sie gedrückt haben und was App und Luftreiniger gezeigt haben.
 
-Erstellen Sie danach eine Meldung mit einem der [Formulare des Projekts](https://github.com/robertomarturano/ha-levoit-eleva-x/issues/new/choose). Die Seite ist öffentlich: Hängen Sie nur eine Datei an, die Sie gelesen haben.
+Erstellen Sie danach eine Meldung mit einem der [Formulare des Projekts](https://github.com/robertomarturano/ha-levoit-eleva-x/issues/new/choose). Die Seite ist öffentlich: Hängen Sie nur Dateien an, die Sie gelesen haben.
 
 ## Versionen von Home Assistant
 

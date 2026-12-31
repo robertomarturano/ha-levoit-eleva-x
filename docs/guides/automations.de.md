@@ -83,7 +83,7 @@ actions:
       value: 120
 ```
 
-**Hinweis, wenn der Filter fast verbraucht ist** (bei anderen Modellen als dem Eleva heißt der Sensor `sensor.purifier_filter_life`):
+**Hinweis, wenn der Filter fast verbraucht ist** (bei anderen Modellen als dem Eleva heißt der Sensor `sensor.purifier_filter_life`; für den Vorfilter des Eleva verwenden Sie `sensor.purifier_pre_filter_life`):
 
 ```yaml
 alias: Filter fast verbraucht

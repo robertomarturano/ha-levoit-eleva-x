@@ -2,7 +2,7 @@
 
 🇬🇧 [English](README.md) · 🇮🇹 [Italiano](README.it.md) · 🇪🇸 [Español](README.es.md) · 🇩🇪 [Deutsch](README.de.md) · 🇳🇱 [Nederlands](README.nl.md) · 🇵🇹 [Português](README.pt.md)
 
-Révision : 0.9.18 · 2026-12-30
+Révision : 1.0.0 · 2026-12-31
 
 Commencez par le [README](../README.fr.md), qui explique l’installation, les limites et les premiers pas.
 

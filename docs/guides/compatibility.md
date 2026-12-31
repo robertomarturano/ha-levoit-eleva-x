@@ -76,7 +76,7 @@ If you want to help, send a report. Also tell us when a function works: that is 
 3. **Read the file before you share it.** It holds no passwords, account data or device identifiers, but Home Assistant adds its own information, such as the time zone and the list of custom components.
 4. Add the model code, what you pressed, and what the app and the purifier showed.
 
-Then open a report with one of the [forms of the project](https://github.com/robertomarturano/ha-levoit-eleva-x/issues/new/choose). The page is public: attach only a file you have read.
+Then open a report with one of the [forms of the project](https://github.com/robertomarturano/ha-levoit-eleva-x/issues/new/choose). The page is public: attach only files you have read.
 
 ## Home Assistant versions
 

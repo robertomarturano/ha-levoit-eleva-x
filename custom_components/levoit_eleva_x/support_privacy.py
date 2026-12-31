@@ -7,7 +7,6 @@
 
 import hashlib
 import hmac
-import ipaddress
 import re
 
 MAX_DEPTH = 5
@@ -131,7 +130,10 @@ PATTERNS_IN_TEXT = _PATTERNS[:3]  # the ones that find their shape inside a long
 _IPV4 = re.compile(r"(?<!\d)(?<!\d\.)(?:\d{1,3}\.){3}\d{1,3}(?!\d|\.\d)")
 _BARE_MAC = re.compile(r"(?<![0-9A-Fa-f])[0-9A-Fa-f]{12}(?![0-9A-Fa-f])")
 _LONG_HEX = re.compile(r"(?i)[0-9a-z]*[0-9a-f]{12,}[0-9a-z]*")
-_IPV6 = re.compile(r"(?<![0-9A-Za-z:])[0-9A-Fa-f:]*:[0-9A-Fa-f:]*(?![0-9A-Za-z:])")
+# Runs that can be, or hold, an IPv6 address: with colons, or with dashes as in a file name.
+_COLON_RUN = re.compile(r"[0-9A-Fa-f:]{3,}")
+_DASH_RUN = re.compile(r"[0-9A-Fa-f-]{3,}")
+_ESCAPED_COLON = re.compile(r"(?i)%(?:25)*3a|\\{1,8}u003a")
 
 
 def is_sensitive_key(key):
@@ -190,21 +192,32 @@ def has_field_below_sensitive(path):
     return isinstance(path, str) and any(map(is_sensitive_key, path.split(".")[:-1]))
 
 
-def _is_ipv6(candidate):
-    # Compressed ("::") or full eight-group forms only: times such as 12:30 never match.
-    if "::" not in candidate and candidate.count(":") != 7:
-        return False
-    try:
-        ipaddress.IPv6Address(candidate)
-    except ValueError:
-        return False
-    return True
+def _holds_ipv6(run, mark):
+    """Whether a run of hexadecimal groups is an IPv6 address, whole, cut or glued to a word.
+
+    By its look and not by its validity: a port, a colon of the sentence or a letter beside it
+    make it invalid, and it is private all the same. A time has groups of two digits at most.
+    """
+    groups = [group for group in run.split(mark) if group]
+    if mark * 2 in run:
+        if mark == "-":
+            return len(groups) >= 3
+        alone = groups and (groups == ["1"] or re.search(r"\d", groups[0]) and len(groups[0]) > 2)
+        return len(groups) >= 2 or bool(alone)
+    if mark == "-":  # a date and a UUID have fewer groups
+        return len(groups) >= 8  # more when a word or a port touches it
+    return len(groups) >= 3 and any(len(g) > 2 or not g.isdigit() for g in groups)
 
 
-def _has_ip(text):
-    if any(all(int(part) <= 255 for part in m.split(".")) for m in _IPV4.findall(text)):
-        return True
-    return any(_is_ipv6(m) for m in _IPV6.findall(text))
+def _has_ipv4(text):
+    return any(all(int(part) <= 255 for part in m.split(".")) for m in _IPV4.findall(text))
+
+
+def _has_ipv6(text):
+    text = _ESCAPED_COLON.sub(":", text)
+    return any(_holds_ipv6(run, ":") for run in _COLON_RUN.findall(text)) or any(
+        _holds_ipv6(run, "-") for run in _DASH_RUN.findall(text)
+    )
 
 
 def _has_bare_mac(text):
@@ -219,16 +232,19 @@ def is_identifier(word):
     """A single word of a log line that is an address or a long hexadecimal ID."""
     if len(word) > 128:
         return True
+    # Before the strip: an address can end with its own colons.
+    if _has_ipv4(word) or _has_ipv6(word):
+        return True
     word = word.strip(",;:.()[]'\"")
-    return _has_bare_mac(word) or _has_ip(word) or _LONG_HEX.fullmatch(word) is not None
+    return _has_bare_mac(word) or _LONG_HEX.fullmatch(word) is not None
 
 
-def _kind(text, ip_allowed=True):
-    """Name the sensitive shape found anywhere in text, or None."""
+def _kind(text, version=False):
+    """Name the sensitive shape found anywhere in text, or None. A version can look like an IPv4."""
     for name, pattern in _PATTERNS[:3]:
         if pattern.search(text) or (name == "mac" and _has_bare_mac(text)):
             return name
-    if ip_allowed and _has_ip(text):
+    if _has_ipv6(text) or (not version and _has_ipv4(text)):
         return "ip"
     if _PATTERNS[3][1].search(text):
         return "hex"
@@ -275,8 +291,8 @@ def sanitize(value, key=None, depth=0):
     if isinstance(value, (bytes, bytearray)):
         return "<redacted:bytes>"
     if isinstance(value, str):
-        exempt = isinstance(key, str) and _VERSION_KEY.search(key) is not None
-        kind = _kind(value, ip_allowed=not exempt)
+        version = isinstance(key, str) and _VERSION_KEY.search(key) is not None
+        kind = _kind(value, version=version)
         if kind:
             return f"<redacted:{kind}>"
         if len(value) > 32:

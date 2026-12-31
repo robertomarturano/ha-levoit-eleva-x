@@ -63,3 +63,12 @@ Bij elke PM-waarde hoort ook een sensor in woorden: **PM 1.0 · Kwaliteit**, **P
 | PM 1.0 | 0–4 | 5–42 | 43–76 | ≥77 |
 | PM 2.5 | 0–5 | 6–50 | 51–90 | ≥91 |
 | PM 10 | 0–15 | 16–120 | 121–195 | ≥196 |
+
+## Voorfilter, licht en firmware
+
+Deze sensoren verschijnen alleen als de luchtreiniger of VeSync de waarde meldt. **Resterende filterdagen**, **Omgevingslicht** en **Firmware** zijn geprobeerd op de Eleva 300X (EU). De app toont **Levensduur voorfilter** niet, dus vergelijken was niet mogelijk.
+
+- **Levensduur voorfilter** (Eleva): het percentage dat volgens de berekening van VeSync over is voordat het voorfilter aandacht nodig heeft.
+- **Resterende filterdagen** (Eleva): de gebruiksdagen die er volgens de schatting van VeSync nog over zijn. Het getal daalt door gebruik, niet elke dag met één.
+- **Omgevingslicht** (Eleva, EverestAir en Vital): “Licht gedetecteerd” als de luchtreiniger licht in de kamer ziet, “Geen licht” als de kamer donker is. Als **Lichtdetectie** uit staat, is de waarde onbekend, omdat de luchtreiniger die niet meer bijwerkt. Het kan enkele minuten duren voordat u een verandering ziet, en licht dat maar een paar minuten brandt, wordt mogelijk niet opgemerkt. Op de EverestAir waarop dit is geprobeerd, gaf deze sensor altijd “Licht gedetecteerd” aan, ook in het donker: vertrouw er bij dat model niet op.
+- **Firmware**: laat u weten wanneer VeSync nieuwere firmware voor de luchtreiniger aanbiedt. Heeft de luchtreiniger twee soorten firmware, dan staat de versie van de tweede tussen haakjes, net als in de app. Er wordt niets geïnstalleerd: werk de luchtreiniger bij in de VeSync-app. Daarna kan de melding nog maximaal een dag blijven staan.

@@ -83,7 +83,7 @@ actions:
       value: 120
 ```
 
-**Notification quand le filtre est presque usé** (sur les modèles autres que l’Eleva, le capteur est `sensor.purifier_filter_life`) :
+**Notification quand le filtre est presque usé** (sur les modèles autres que l’Eleva, le capteur est `sensor.purifier_filter_life` ; pour le préfiltre de l’Eleva, utilisez `sensor.purifier_pre_filter_life`) :
 
 ```yaml
 alias: Filtre presque usé

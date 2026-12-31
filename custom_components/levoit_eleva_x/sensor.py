@@ -10,7 +10,7 @@ from homeassistant.const import PERCENTAGE, UnitOfDensity, UnitOfTime
 from homeassistant.helpers.entity import EntityCategory
 from pyvesync.const import DeviceStatus
 
-from .api import on_value, state_value
+from .api import on_value
 from .coordinator import PurifierConfigEntry
 from .eleva import Eleva300X, LibraryPurifierV2
 from .eleva_protocol import is_eleva, presented_mode
@@ -18,7 +18,7 @@ from .entity import (
     MappingSessionEntity,
     PurifierEntity,
     is_read_only,
-    is_registered,
+    is_reported,
     prepare_mapping_session,
     register_mapping_session,
     setup_discovery,
@@ -31,20 +31,20 @@ PARALLEL_UPDATES = 0
 SENSORS = {
     "filter_life": (None, PERCENTAGE),
     "carbon_filter_life": (None, PERCENTAGE),
+    "pre_filter_life": (None, PERCENTAGE),
+    "filter_remaining_days": (SensorDeviceClass.DURATION, UnitOfTime.DAYS),
     "aqi": (SensorDeviceClass.AQI, None),
     "pm1": (SensorDeviceClass.PM1, UnitOfDensity.MICROGRAMS_PER_CUBIC_METER),
     "pm25": (SensorDeviceClass.PM25, UnitOfDensity.MICROGRAMS_PER_CUBIC_METER),
     "pm10": (SensorDeviceClass.PM10, UnitOfDensity.MICROGRAMS_PER_CUBIC_METER),
     "air_quality_level": (None, None),
 }
+FILTERS = ("filter_life", "carbon_filter_life", "pre_filter_life", "filter_remaining_days")
 
 
 async def async_setup_entry(hass, entry: PurifierConfigEntry, async_add_entities):
     def wanted(key, device, field, suffix):
-        """Reported now, or already the user's and readable on this purifier."""
-        return state_value(device, field) is not None or (
-            hasattr(device.state, field) and is_registered(hass, "sensor", f"{key}_{suffix}")
-        )
+        return is_reported(hass, "sensor", device, field, f"{key}_{suffix}")
 
     def factory(c, k, d):
         entities = [
@@ -89,7 +89,7 @@ class PurifierSensor(PurifierEntity, SensorEntity):
             self._attr_state_class = SensorStateClass.MEASUREMENT
         if field == "filter_life" and is_eleva(device):
             self._attr_translation_key = "hepa_filter_life"
-        if field in ("filter_life", "carbon_filter_life"):
+        if field in FILTERS:
             self._attr_entity_category = EntityCategory.DIAGNOSTIC
 
     @property

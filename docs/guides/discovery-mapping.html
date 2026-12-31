@@ -8,7 +8,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="levoit-guide-revision" content="0.9.18">
+<meta name="levoit-guide-revision" content="1.0.0">
 <meta name="color-scheme" content="light dark">
 <title>Levoit Eleva X — Function mapping guide</title>
 <style>
@@ -112,9 +112,9 @@ footer.lf{margin-top:36px;font-size:.9rem;color:var(--muted);border-top:1px soli
 </nav>
 </header>
 <main id="main" tabindex="-1">
-<section class="lang" id="lang-en" lang="en" data-lang="en" data-revision="0.9.18" data-skip="Skip to content" data-title="Levoit Eleva X — Function mapping guide">
+<section class="lang" id="lang-en" lang="en" data-lang="en" data-revision="1.0.0" data-skip="Skip to content" data-title="Levoit Eleva X — Function mapping guide">
 <h1>Function mapping (guided discovery), step by step</h1>
-<p class="rev">Revision <span class="rev-num">0.9.18</span> · 2026-12-30</p>
+<p class="rev">Revision <span class="rev-num">1.0.0</span> · 2026-12-31</p>
 
 <nav class="toc" aria-labelledby="en-toc"><h2 id="en-toc">Contents</h2><ol>
 <li><a href="#en-what">What function mapping is</a></li>
@@ -339,7 +339,7 @@ footer.lf{margin-top:36px;font-size:.9rem;color:var(--muted);border-top:1px soli
 <li><strong>It never contains:</strong> passwords, tokens, the account e-mail, device IDs, names or addresses. Devices appear as pseudonyms. Each entry passes the same privacy filter as support mode.</li>
 </ul>
 <p><strong>Download:</strong> open the purifier's device page, then the three-dot menu → <em>Download diagnostics</em> (Home Assistant's own menu item, shown in your Home Assistant language). Use the <em>device</em> download, not the one of the integration entry, which carries the support report instead. The device file contains only the mapping log for that purifier's model. Home Assistant adds its own system information (such as the time zone and the list of custom components): read the file before sharing it.</p>
-<p><strong>GitHub:</strong> a link to open an issue will appear in the mapping form once the project is published. Until then the form shows no link: send the file privately to whoever is helping you.</p>
+<p><strong>GitHub:</strong> the mapping form has a link to open a report in the project. The page is public: attach only files you have read.</p>
 
 <h2 id="en-untried">Functions not yet tried on your model</h2>
 <p>Some functions work the same way as the others, but nobody has tried them on your exact model. The sensor <strong class="ui">Model verification</strong> on the purifier's page says which case is yours:</p>
@@ -362,7 +362,7 @@ footer.lf{margin-top:36px;font-size:.9rem;color:var(--muted);border-top:1px soli
 <li>the mapping log, if you used mapping (<a href="#en-log">section 7</a>);</li>
 <li>the model code, what you pressed, and what the app and the purifier showed.</li>
 </ul>
-<p><strong>Read every file before you share it.</strong> The project has no public page for reports yet: send them privately to whoever is helping you.</p>
+<p><strong>Read every file before you share it.</strong> Then open a report with one of the forms of the project. The page is public: attach only files you have read.</p>
 <h3>Models, functions and what was tried</h3>
 <p>Every function of the EverestAir <code>LAP-EL551S-AEUR</code> in the table was tried. On the Eleva 300X (EU) the six functions with their own entities were tried too; <span class="fn">Quiet period</span> by schedule was not.</p>
 <div class="tw models" tabindex="0"><table>
@@ -411,7 +411,7 @@ footer.lf{margin-top:36px;font-size:.9rem;color:var(--muted);border-top:1px soli
 <dd>The cloud did not confirm the change within the confirmation window. Check the app; the command is not resent. The cloud may simply be slow (2–5 minutes).</dd>
 <dt>A mapped switch or selection answers with an error.</dt>
 <dd>The cloud still shows old data after a recent change, the read failed, or a mapping session is running on that purifier. Usually nothing was sent. If the answer was lost, the command may have worked: check the app before trying again.</dd>
-<dt>Known limits of 0.9.18</dt>
+<dt>Known limits of 1.0.0</dt>
 <dd><ul>
 <li>Only one function has been mapped on a real purifier so far: <span class="fn">Adaptive start</span>, on an Eleva 300X. The rest has automated tests only.</li>
 <li>On the Eleva, auto profile, <span class="fn">Adaptive start</span>, the dynamic modes and <span class="fn">Quiet period</span> are sent together with the related settings, copied from a fresh cloud read. If one of them is missing or uncertain, nothing is sent. On Vital Pet and unknown purifiers the commands are guessed from the name of the field and, except for <span class="fn">Quiet period</span>, carry only that value.</li>
@@ -438,9 +438,9 @@ footer.lf{margin-top:36px;font-size:.9rem;color:var(--muted);border-top:1px soli
 </dl>
 <footer class="lf"><p>User guide: <a href="../README.md">English user guide</a>.</p></footer>
 </section>
-<section class="lang" id="lang-it" lang="it" data-lang="it" data-revision="0.9.18" data-skip="Vai al contenuto" data-title="Levoit Eleva X — Guida alla mappatura funzioni">
+<section class="lang" id="lang-it" lang="it" data-lang="it" data-revision="1.0.0" data-skip="Vai al contenuto" data-title="Levoit Eleva X — Guida alla mappatura funzioni">
 <h1>Mappatura funzioni (discovery guidata), passo per passo</h1>
-<p class="rev">Revisione <span class="rev-num">0.9.18</span> · 2026-12-30</p>
+<p class="rev">Revisione <span class="rev-num">1.0.0</span> · 2026-12-31</p>
 <p class="note tnote">Traduzione della pagina inglese, che resta il testo di riferimento. Testo sottoposto a revisione linguistica automatica, poi letto dall’autore del progetto. Le etichette dell’interfaccia sono quelle dell’integrazione in italiano.</p>
 <nav class="toc" aria-labelledby="it-toc"><h2 id="it-toc">Indice</h2><ol>
 <li><a href="#it-what">Che cos’è la mappatura funzioni</a></li>
@@ -665,7 +665,7 @@ footer.lf{margin-top:36px;font-size:.9rem;color:var(--muted);border-top:1px soli
 <li><strong>Non contiene mai:</strong> password, token, l’email dell’account, ID, nomi o indirizzi dei dispositivi. I dispositivi compaiono come pseudonimi. Ogni voce passa attraverso lo stesso filtro di privacy della modalità supporto.</li>
 </ul>
 <p><strong>Download:</strong> apri la pagina del dispositivo del purificatore, poi il menu a tre puntini → <em>Scarica la diagnostica</em> (voce di Home Assistant, mostrata nella lingua del tuo Home Assistant). Usa il download del <em>dispositivo</em>, non quello della voce dell’integrazione, che contiene invece il report di supporto. Il file del dispositivo contiene solo il registro della mappatura per il modello di quel purificatore. Home Assistant aggiunge le proprie informazioni di sistema (come il fuso orario e l’elenco dei componenti personalizzati): leggi il file prima di condividerlo.</p>
-<p><strong>GitHub:</strong> un collegamento per aprire una segnalazione comparirà nel modulo di mappatura quando il progetto sarà pubblicato. Fino ad allora il modulo non mostra alcun collegamento: invia il file in privato a chi ti sta aiutando.</p>
+<p><strong>GitHub:</strong> il modulo di mappatura ha un collegamento per aprire una segnalazione nel progetto. La pagina è pubblica: allega solo file che hai letto.</p>
 
 <h2 id="it-untried">Funzioni non ancora provate sul tuo modello</h2>
 <p>Alcune funzioni si usano come le altre, ma nessuno le ha provate sul tuo modello esatto. Il sensore <strong class="ui">Verifica del modello</strong>, nella pagina del purificatore, dice in quale caso sei:</p>
@@ -688,7 +688,7 @@ footer.lf{margin-top:36px;font-size:.9rem;color:var(--muted);border-top:1px soli
 <li>il registro della mappatura, se l’hai usata (<a href="#it-log">sezione 7</a>);</li>
 <li>il codice del modello, che cosa hai premuto e che cosa hanno mostrato l’app e il purificatore.</li>
 </ul>
-<p><strong>Leggi ogni file prima di condividerlo.</strong> Il progetto non ha ancora una pagina pubblica per le segnalazioni: manda tutto in privato a chi ti sta aiutando.</p>
+<p><strong>Leggi ogni file prima di condividerlo.</strong> Poi apri una segnalazione con uno dei moduli del progetto. La pagina è pubblica: allega solo file che hai letto.</p>
 <h3>Modelli, funzioni e che cosa è stato provato</h3>
 <p>Sull’EverestAir <code>LAP-EL551S-AEUR</code> sono state provate tutte le funzioni della tabella. Sull’Eleva 300X (EU) sono state provate anche le sei funzioni con entità proprie; non ancora <span class="fn">Fascia silenziosa</span> a orario.</p>
 <div class="tw models" tabindex="0"><table>
@@ -737,7 +737,7 @@ footer.lf{margin-top:36px;font-size:.9rem;color:var(--muted);border-top:1px soli
 <dd>Il cloud non ha confermato la modifica entro la finestra di conferma. Controlla l’app; il comando non viene reinviato. Il cloud può semplicemente essere lento (2–5 minuti).</dd>
 <dt>Un interruttore o una selezione mappati rispondono con un errore.</dt>
 <dd>Il cloud mostra ancora dati vecchi dopo una modifica recente, la lettura non è riuscita oppure è in corso una mappatura su quel purificatore. Di solito non è stato inviato nulla. Se si è persa la risposta, il comando può essere riuscito: controlla l’app prima di riprovare.</dd>
-<dt>Limiti noti della 0.9.18</dt>
+<dt>Limiti noti della 1.0.0</dt>
 <dd><ul>
 <li>Finora una sola funzione è stata mappata su un purificatore vero: <span class="fn">Avvio adattivo</span>, su un Eleva 300X. Il resto ha solo test automatici.</li>
 <li>Sull’Eleva il profilo automatico, <span class="fn">Avvio adattivo</span>, le modalità dinamiche e <span class="fn">Fascia silenziosa</span> vengono inviati insieme alle impostazioni collegate, copiate da una lettura appena fatta dal cloud. Se una manca o è incerta, non viene inviato nulla. Sui Vital Pet e sui purificatori sconosciuti i comandi sono dedotti dal nome del campo e, tranne che per <span class="fn">Fascia silenziosa</span>, portano solo quel valore.</li>
@@ -764,9 +764,9 @@ footer.lf{margin-top:36px;font-size:.9rem;color:var(--muted);border-top:1px soli
 </dl>
 <footer class="lf"><p>Guida utente: <a href="../README.it.md">guida utente in italiano</a> (<a href="../README.md">originale inglese</a>).</p></footer>
 </section>
-<section class="lang" id="lang-es" lang="es" data-lang="es" data-revision="0.9.18" data-skip="Ir al contenido" data-title="Levoit Eleva X — Guía del mapeo de funciones">
+<section class="lang" id="lang-es" lang="es" data-lang="es" data-revision="1.0.0" data-skip="Ir al contenido" data-title="Levoit Eleva X — Guía del mapeo de funciones">
 <h1>Mapeo de funciones (descubrimiento guiado), paso a paso</h1>
-<p class="rev">Revisión <span class="rev-num">0.9.18</span> · 2026-12-30</p>
+<p class="rev">Revisión <span class="rev-num">1.0.0</span> · 2026-12-31</p>
 <p class="note tnote">Traducción de la página en inglés, que sigue siendo el texto de referencia. Texto sometido a una revisión lingüística automática; todavía no lo ha revisado un hablante nativo. Las etiquetas de la interfaz son las de la integración en español (España).</p>
 <nav class="toc" aria-labelledby="es-toc"><h2 id="es-toc">Índice</h2><ol>
 <li><a href="#es-what">Qué es el mapeo de funciones</a></li>
@@ -991,7 +991,7 @@ footer.lf{margin-top:36px;font-size:.9rem;color:var(--muted);border-top:1px soli
 <li><strong>Nunca contiene:</strong> contraseñas, tokens, el correo de la cuenta, ID, nombres ni direcciones de los dispositivos. Los dispositivos aparecen con seudónimos. Cada entrada pasa por el mismo filtro de privacidad que el modo de soporte.</li>
 </ul>
 <p><strong>Descarga:</strong> abre la página del dispositivo del purificador y el menú de tres puntos → <em>Descargar diagnósticos</em> (opción propia de Home Assistant, en el idioma de tu Home Assistant). Usa la descarga del <em>dispositivo</em>, no la de la entrada de la integración, que contiene el informe de soporte. El archivo del dispositivo contiene solo el registro del mapeo del modelo de ese purificador. Home Assistant añade su propia información del sistema (como la zona horaria y la lista de componentes personalizados): lee el archivo antes de compartirlo.</p>
-<p><strong>GitHub:</strong> cuando el proyecto se publique, el formulario de mapeo mostrará un enlace para abrir una incidencia. Hasta entonces no hay enlace: envía el archivo en privado a quien te esté ayudando.</p>
+<p><strong>GitHub:</strong> el formulario de mapeo tiene un enlace para abrir una incidencia en el proyecto. La página es pública: adjunta solo archivos que hayas leído.</p>
 
 <h2 id="es-untried">Funciones todavía sin probar en tu modelo</h2>
 <p>Algunas funciones se usan como las demás, pero nadie las ha probado en tu modelo exacto. El sensor <strong class="ui">Verificación del modelo</strong>, en la página del purificador, indica cuál es tu caso:</p>
@@ -1008,13 +1008,13 @@ footer.lf{margin-top:36px;font-size:.9rem;color:var(--muted);border-top:1px soli
 <li>Mira en la app o en el purificador si ha cambiado algo.</li>
 </ol>
 <h3>Si quieres ayudar</h3>
-<p>Cuéntanos también cuándo una función va bien: así es como pasa a estar verificada. Envía:</p>
+<p>Cuéntanos también si una función va bien: así es como pasa a estar verificada. Envía:</p>
 <ul>
 <li>los <em>diagnósticos</em> de la entrada de la integración, descargados con <strong class="ui">Modo de soporte</strong> activado y después de enviar el comando una vez más (<a href="compatibility.es.md">cómo se hace</a>);</li>
 <li>el registro del mapeo, si lo has usado (<a href="#es-log">sección 7</a>);</li>
 <li>el código del modelo, qué pulsaste y qué mostraron la app y el purificador.</li>
 </ul>
-<p><strong>Lee cada archivo antes de compartirlo.</strong> El proyecto todavía no tiene una página pública para los informes: envíalo todo en privado a quien te esté ayudando.</p>
+<p><strong>Lee cada archivo antes de compartirlo.</strong> Después abre una incidencia con uno de los formularios del proyecto. La página es pública: adjunta solo archivos que hayas leído.</p>
 <h3>Modelos, funciones y qué se ha probado</h3>
 <p>En el EverestAir <code>LAP-EL551S-AEUR</code> se han probado todas las funciones de la tabla. En el Eleva 300X (EU) se han probado también las seis funciones con entidades propias; todavía no <span class="fn">Franja silenciosa</span> con horario.</p>
 <div class="tw models" tabindex="0"><table>
@@ -1063,7 +1063,7 @@ footer.lf{margin-top:36px;font-size:.9rem;color:var(--muted);border-top:1px soli
 <dd>La nube no confirmó el cambio dentro del plazo de confirmación. Comprueba la app; el comando no se reenvía. Puede que la nube simplemente vaya lenta (2–5 minutos).</dd>
 <dt>Un interruptor o una lista mapeados responden con un error.</dt>
 <dd>La nube todavía muestra datos antiguos tras un cambio reciente, la lectura ha fallado o hay un mapeo en curso en ese purificador. Normalmente no se ha enviado nada. Si se perdió la respuesta, el comando puede haber funcionado: comprueba la app antes de volver a intentarlo.</dd>
-<dt>Límites conocidos de la 0.9.18</dt>
+<dt>Límites conocidos de la 1.0.0</dt>
 <dd><ul>
 <li>Hasta ahora solo se ha mapeado una función en un purificador real: <span class="fn">Arranque adaptativo</span>, en un Eleva 300X. El resto solo tiene pruebas automáticas.</li>
 <li>En el Eleva, el perfil automático, <span class="fn">Arranque adaptativo</span>, los modos dinámicos y <span class="fn">Franja silenciosa</span> se envían junto con los ajustes relacionados, copiados de una lectura recién hecha de la nube. Si falta alguno o es incierto, no se envía nada. En los Vital Pet y en los purificadores desconocidos, los comandos se deducen del nombre del campo y, salvo en <span class="fn">Franja silenciosa</span>, llevan solo ese valor.</li>
@@ -1090,9 +1090,9 @@ footer.lf{margin-top:36px;font-size:.9rem;color:var(--muted);border-top:1px soli
 </dl>
 <footer class="lf"><p>Guía de usuario: <a href="../README.es.md">guía en español</a> (<a href="../README.md">original en inglés</a>).</p></footer>
 </section>
-<section class="lang" id="lang-fr" lang="fr" data-lang="fr" data-revision="0.9.18" data-skip="Aller au contenu" data-title="Levoit Eleva X — Guide du mappage de fonctions">
+<section class="lang" id="lang-fr" lang="fr" data-lang="fr" data-revision="1.0.0" data-skip="Aller au contenu" data-title="Levoit Eleva X — Guide du mappage de fonctions">
 <h1>Mappage de fonctions (découverte guidée), étape par étape</h1>
-<p class="rev">Révision <span class="rev-num">0.9.18</span> · 2026-12-30</p>
+<p class="rev">Révision <span class="rev-num">1.0.0</span> · 2026-12-31</p>
 <p class="note tnote">Traduction de la page anglaise, qui reste le texte de référence. Texte soumis à une relecture linguistique automatique ; aucune personne de langue maternelle française ne l’a encore relu. Les libellés de l’interface sont ceux de l’intégration en français.</p>
 <nav class="toc" aria-labelledby="fr-toc"><h2 id="fr-toc">Sommaire</h2><ol>
 <li><a href="#fr-what">Qu’est-ce que le mappage de fonctions</a></li>
@@ -1317,7 +1317,7 @@ footer.lf{margin-top:36px;font-size:.9rem;color:var(--muted);border-top:1px soli
 <li><strong>Il ne contient jamais :</strong> mots de passe, jetons, l’adresse e-mail du compte, ID, noms ou adresses des appareils. Les appareils apparaissent sous des pseudonymes. Chaque entrée passe le même filtre de confidentialité que le mode assistance.</li>
 </ul>
 <p><strong>Téléchargement :</strong> ouvrez la page de l’appareil du purificateur, puis le menu à trois points → <em>Télécharger les diagnostics</em> (entrée propre à Home Assistant, dans la langue de votre Home Assistant). Utilisez le téléchargement de l’<em>appareil</em>, pas celui de l’entrée de l’intégration, qui contient le rapport d’assistance. Le fichier de l’appareil ne contient que le journal du mappage pour le modèle de ce purificateur. Home Assistant ajoute ses propres informations système (comme le fuseau horaire et la liste des composants personnalisés) : lisez le fichier avant de le partager.</p>
-<p><strong>GitHub :</strong> un lien pour ouvrir un ticket apparaîtra dans le formulaire de mappage quand le projet sera publié. D’ici là, aucun lien n’est affiché : envoyez le fichier en privé à la personne qui vous aide.</p>
+<p><strong>GitHub :</strong> le formulaire de mappage contient un lien pour ouvrir un signalement dans le projet. La page est publique : ne joignez que des fichiers que vous avez lus.</p>
 
 <h2 id="fr-untried">Fonctions pas encore essayées sur votre modèle</h2>
 <p>Certaines fonctions s’utilisent comme les autres, mais personne ne les a essayées sur votre modèle exact. Le capteur <strong class="ui">Vérification du modèle</strong>, sur la page du purificateur, indique votre cas :</p>
@@ -1340,7 +1340,7 @@ footer.lf{margin-top:36px;font-size:.9rem;color:var(--muted);border-top:1px soli
 <li>le journal du mappage, si vous l’avez utilisé (<a href="#fr-log">section 7</a>) ;</li>
 <li>le code du modèle, ce que vous avez fait, et ce qu’ont montré l’application et le purificateur.</li>
 </ul>
-<p><strong>Lisez chaque fichier avant de le partager.</strong> Le projet n’a pas encore de page publique pour les rapports : envoyez le tout en privé à la personne qui vous aide.</p>
+<p><strong>Lisez chaque fichier avant de le partager.</strong> Ouvrez ensuite un signalement avec l’un des formulaires du projet. La page est publique : ne joignez que des fichiers que vous avez lus.</p>
 <h3>Modèles, fonctions et ce qui a été essayé</h3>
 <p>Sur l’EverestAir <code>LAP-EL551S-AEUR</code>, toutes les fonctions du tableau ont été essayées. Sur l’Eleva 300X (EU), les six fonctions qui ont leurs propres entités ont été essayées aussi ; pas encore <span class="fn">Plage silencieuse</span> programmée.</p>
 <div class="tw models" tabindex="0"><table>
@@ -1389,7 +1389,7 @@ footer.lf{margin-top:36px;font-size:.9rem;color:var(--muted);border-top:1px soli
 <dd>Le cloud n’a pas confirmé la modification dans le délai de confirmation. Vérifiez dans l’application ; la commande n’est pas renvoyée. Le cloud est peut-être simplement lent (2–5 minutes).</dd>
 <dt>Un interrupteur mappé ou une liste mappée renvoie une erreur.</dt>
 <dd>Le cloud affiche encore d’anciennes données après un changement récent, la lecture a échoué ou une session de mappage est en cours sur ce purificateur. En général, rien n’a été envoyé. Si la réponse s’est perdue, la commande a pu fonctionner : vérifiez dans l’application avant de réessayer.</dd>
-<dt>Limites connues de la 0.9.18</dt>
+<dt>Limites connues de la 1.0.0</dt>
 <dd><ul>
 <li>Une seule fonction a été mappée jusqu’ici sur un vrai purificateur : <span class="fn">Démarrage adaptatif</span>, sur un Eleva 300X. Le reste n’a que des tests automatiques.</li>
 <li>Sur l’Eleva, le profil automatique, <span class="fn">Démarrage adaptatif</span>, les modes dynamiques et <span class="fn">Plage silencieuse</span> sont envoyés avec les réglages liés, copiés depuis une lecture du cloud faite à l’instant. Si l’un d’eux manque ou est incertain, rien n’est envoyé. Sur les Vital Pet et les purificateurs inconnus, les commandes sont déduites du nom du champ et, sauf pour <span class="fn">Plage silencieuse</span>, ne portent que cette valeur.</li>
@@ -1416,9 +1416,9 @@ footer.lf{margin-top:36px;font-size:.9rem;color:var(--muted);border-top:1px soli
 </dl>
 <footer class="lf"><p>Guide d’utilisation : <a href="../README.fr.md">guide en français</a> (<a href="../README.md">original anglais</a>).</p></footer>
 </section>
-<section class="lang" id="lang-de" lang="de" data-lang="de" data-revision="0.9.18" data-skip="Zum Inhalt springen" data-title="Levoit Eleva X – Anleitung zur Funktionszuordnung">
+<section class="lang" id="lang-de" lang="de" data-lang="de" data-revision="1.0.0" data-skip="Zum Inhalt springen" data-title="Levoit Eleva X – Anleitung zur Funktionszuordnung">
 <h1>Funktionszuordnung (geführte Discovery), Schritt für Schritt</h1>
-<p class="rev">Revision <span class="rev-num">0.9.18</span> · 2026-12-30</p>
+<p class="rev">Revision <span class="rev-num">1.0.0</span> · 2026-12-31</p>
 <p class="note tnote">Übersetzung der englischen Seite, die der maßgebliche Text bleibt. Der Text wurde automatisch sprachlich geprüft; eine muttersprachliche Prüfung durch eine Person steht noch aus. Die Bezeichnungen der Oberfläche sind die der Integration auf Deutsch.</p>
 <nav class="toc" aria-labelledby="de-toc"><h2 id="de-toc">Inhalt</h2><ol>
 <li><a href="#de-what">Was die Funktionszuordnung ist</a></li>
@@ -1643,7 +1643,7 @@ footer.lf{margin-top:36px;font-size:.9rem;color:var(--muted);border-top:1px soli
 <li><strong>Es enthält nie:</strong> Passwörter, Tokens, die E-Mail-Adresse des Kontos, Geräte-IDs, -namen oder -adressen. Geräte erscheinen als Pseudonyme. Jeder Eintrag durchläuft denselben Datenschutzfilter wie im Supportmodus.</li>
 </ul>
 <p><strong>Download:</strong> Öffnen Sie die Geräteseite des Luftreinigers, dann das Drei-Punkte-Menü → <em>Diagnosedaten herunterladen</em> (Menüpunkt von Home Assistant, in der Sprache Ihres Home Assistant). Verwenden Sie den Download des <em>Geräts</em>, nicht den des Integrationseintrags, der stattdessen den Supportbericht enthält. Die Gerätedatei enthält nur das Zuordnungsprotokoll für das Modell dieses Luftreinigers. Home Assistant fügt eigene Systeminformationen hinzu (etwa die Zeitzone und die Liste der benutzerdefinierten Komponenten): Lesen Sie die Datei, bevor Sie sie teilen.</p>
-<p><strong>GitHub:</strong> Ein Link zum Öffnen eines Issues erscheint im Zuordnungsformular, sobald das Projekt veröffentlicht ist. Bis dahin zeigt das Formular keinen Link: Senden Sie die Datei privat an die Person, die Ihnen hilft.</p>
+<p><strong>GitHub:</strong> Das Zuordnungsformular enthält einen Link, über den Sie eine Meldung im Projekt erstellen können. Die Seite ist öffentlich: Hängen Sie nur Dateien an, die Sie gelesen haben.</p>
 
 <h2 id="de-untried">Funktionen, die an Ihrem Modell noch nicht erprobt wurden</h2>
 <p>Manche Funktionen bedienen Sie wie die anderen, aber niemand hat sie an genau Ihrem Modell erprobt. Der Sensor <strong class="ui">Modellprüfung</strong> auf der Seite des Luftreinigers sagt, welcher Fall für Sie gilt:</p>
@@ -1666,7 +1666,7 @@ footer.lf{margin-top:36px;font-size:.9rem;color:var(--muted);border-top:1px soli
 <li>das Zuordnungsprotokoll, wenn Sie die Zuordnung verwendet haben (<a href="#de-log">Abschnitt 7</a>);</li>
 <li>den Modellcode, was Sie gedrückt haben und was App und Luftreiniger gezeigt haben.</li>
 </ul>
-<p><strong>Lesen Sie jede Datei, bevor Sie sie weitergeben.</strong> Das Projekt hat noch keine öffentliche Seite für Berichte: Senden Sie alles privat an die Person, die Ihnen hilft.</p>
+<p><strong>Lesen Sie jede Datei, bevor Sie sie weitergeben.</strong> Erstellen Sie danach eine Meldung mit einem der Formulare des Projekts. Die Seite ist öffentlich: Hängen Sie nur Dateien an, die Sie gelesen haben.</p>
 <h3>Modelle, Funktionen und was erprobt wurde</h3>
 <p>Beim EverestAir <code>LAP-EL551S-AEUR</code> wurden alle Funktionen der Tabelle erprobt. Beim Eleva 300X (EU) wurden auch die sechs Funktionen mit eigenen Entitäten erprobt; noch nicht <span class="fn">Ruhezeit</span> nach Zeitplan.</p>
 <div class="tw models" tabindex="0"><table>
@@ -1715,7 +1715,7 @@ footer.lf{margin-top:36px;font-size:.9rem;color:var(--muted);border-top:1px soli
 <dd>Die Cloud hat die Änderung nicht innerhalb des Bestätigungszeitraums bestätigt. Prüfen Sie die App; der Befehl wird nicht erneut gesendet. Die Cloud ist vielleicht einfach langsam (2–5 Minuten).</dd>
 <dt>Ein zugeordneter Schalter oder eine zugeordnete Auswahl meldet einen Fehler.</dt>
 <dd>Die Cloud zeigt nach einer kürzlichen Änderung noch alte Daten, die Abfrage ist fehlgeschlagen oder für diesen Luftreiniger läuft gerade eine Zuordnung. Meist wurde nichts gesendet. Ging die Antwort verloren, kann der Befehl gewirkt haben: Prüfen Sie die App, bevor Sie es erneut versuchen.</dd>
-<dt>Bekannte Grenzen von 0.9.18</dt>
+<dt>Bekannte Grenzen von 1.0.0</dt>
 <dd><ul>
 <li>Bisher wurde nur eine Funktion an einem echten Luftreiniger zugeordnet: <span class="fn">Adaptiver Start</span>, an einem Eleva 300X. Für den Rest gibt es nur automatische Tests.</li>
 <li>Beim Eleva: Automatikprofil, <span class="fn">Adaptiver Start</span>, die dynamischen Modi und <span class="fn">Ruhezeit</span> werden zusammen mit den zugehörigen Einstellungen gesendet, die aus einer gerade erfolgten Cloud-Abfrage kopiert werden. Fehlt eine davon oder ist sie unsicher, wird nichts gesendet. Bei Vital Pet und unbekannten Luftreinigern werden die Befehle aus dem Feldnamen abgeleitet und enthalten, außer bei <span class="fn">Ruhezeit</span>, nur diesen Wert.</li>
@@ -1742,9 +1742,9 @@ footer.lf{margin-top:36px;font-size:.9rem;color:var(--muted);border-top:1px soli
 </dl>
 <footer class="lf"><p>Benutzerhandbuch: <a href="../README.de.md">Handbuch auf Deutsch</a> (<a href="../README.md">englisches Original</a>).</p></footer>
 </section>
-<section class="lang" id="lang-nl" lang="nl" data-lang="nl" data-revision="0.9.18" data-skip="Naar de inhoud" data-title="Levoit Eleva X — Handleiding functies koppelen">
+<section class="lang" id="lang-nl" lang="nl" data-lang="nl" data-revision="1.0.0" data-skip="Naar de inhoud" data-title="Levoit Eleva X — Handleiding functies koppelen">
 <h1>Functies koppelen (begeleide discovery), stap voor stap</h1>
-<p class="rev">Revisie <span class="rev-num">0.9.18</span> · 2026-12-30</p>
+<p class="rev">Revisie <span class="rev-num">1.0.0</span> · 2026-12-31</p>
 <p class="note tnote">Vertaling van de Engelse pagina, die de maatgevende tekst blijft. De tekst is automatisch taalkundig gecontroleerd; een moedertaalspreker heeft hem nog niet nagelezen. De labels van de interface zijn die van de integratie in het Nederlands.</p>
 <nav class="toc" aria-labelledby="nl-toc"><h2 id="nl-toc">Inhoud</h2><ol>
 <li><a href="#nl-what">Wat functies koppelen is</a></li>
@@ -1969,7 +1969,7 @@ footer.lf{margin-top:36px;font-size:.9rem;color:var(--muted);border-top:1px soli
 <li><strong>Het bevat nooit:</strong> wachtwoorden, tokens, het e-mailadres van het account, apparaat-ID’s, -namen of -adressen. Apparaten verschijnen als pseudoniemen. Elke regel gaat door hetzelfde privacyfilter als de ondersteuningsmodus.</li>
 </ul>
 <p><strong>Downloaden:</strong> open de apparaatpagina van de luchtreiniger en dan het menu met drie puntjes → <em>Diagnostiek downloaden</em> (menu-item van Home Assistant, in de taal van uw Home Assistant). Gebruik de download van het <em>apparaat</em>, niet die van de integratievermelding, die het ondersteuningsrapport bevat. Het apparaatbestand bevat alleen het koppelingslogboek voor het model van deze luchtreiniger. Home Assistant voegt eigen systeeminformatie toe (zoals de tijdzone en de lijst met aangepaste componenten): lees het bestand voordat u het deelt.</p>
-<p><strong>GitHub:</strong> zodra het project is gepubliceerd, verschijnt in het koppelformulier een link om een issue te openen. Tot dan toont het formulier geen link: stuur het bestand privé naar wie u helpt.</p>
+<p><strong>GitHub:</strong> het koppelformulier bevat een link om een melding in het project te maken. De pagina is openbaar: voeg alleen bestanden toe die u hebt gelezen.</p>
 
 <h2 id="nl-untried">Functies die op uw model nog niet zijn geprobeerd</h2>
 <p>Sommige functies gebruikt u zoals de andere, maar niemand heeft ze op precies uw model geprobeerd. De sensor <strong class="ui">Modelcontrole</strong> op de pagina van de luchtreiniger zegt welk geval het uwe is:</p>
@@ -1992,7 +1992,7 @@ footer.lf{margin-top:36px;font-size:.9rem;color:var(--muted);border-top:1px soli
 <li>het koppelingslogboek, als u hebt gekoppeld (<a href="#nl-log">sectie 7</a>);</li>
 <li>de modelcode, wat u hebt ingedrukt en wat de app en de luchtreiniger lieten zien.</li>
 </ul>
-<p><strong>Lees elk bestand voordat u het deelt.</strong> Het project heeft nog geen openbare pagina voor rapporten: stuur alles privé naar wie u helpt.</p>
+<p><strong>Lees elk bestand voordat u het deelt.</strong> Maak daarna een melding met een van de formulieren van het project. De pagina is openbaar: voeg alleen bestanden toe die u hebt gelezen.</p>
 <h3>Modellen, functies en wat is geprobeerd</h3>
 <p>Op de EverestAir <code>LAP-EL551S-AEUR</code> zijn alle functies van de tabel geprobeerd. Op de Eleva 300X (EU) zijn ook de zes functies met eigen entiteiten geprobeerd; nog niet <span class="fn">Stille periode</span> volgens schema.</p>
 <div class="tw models" tabindex="0"><table>
@@ -2041,7 +2041,7 @@ footer.lf{margin-top:36px;font-size:.9rem;color:var(--muted);border-top:1px soli
 <dd>De cloud heeft de wijziging niet binnen de bevestigingstermijn bevestigd. Controleer de app; de opdracht wordt niet opnieuw verstuurd. De cloud is misschien gewoon traag (2–5 minuten).</dd>
 <dt>Een gekoppelde schakelaar of keuzelijst geeft een fout.</dt>
 <dd>De cloud toont na een recente wijziging nog oude gegevens, het uitlezen is mislukt of er loopt een koppelsessie voor deze luchtreiniger. Meestal is er niets verstuurd. Is het antwoord verloren gegaan, dan kan de opdracht gelukt zijn: controleer de app voordat u het opnieuw probeert.</dd>
-<dt>Bekende beperkingen van 0.9.18</dt>
+<dt>Bekende beperkingen van 1.0.0</dt>
 <dd><ul>
 <li>Tot nu toe is maar één functie op een echte luchtreiniger gekoppeld: <span class="fn">Adaptieve start</span>, op een Eleva 300X. Voor de rest zijn er alleen automatische tests.</li>
 <li>Op de Eleva worden het automatische profiel, <span class="fn">Adaptieve start</span>, de dynamische modi en <span class="fn">Stille periode</span> samen met de verwante instellingen verstuurd, overgenomen uit een zojuist uitgevoerde uitlezing van de cloud. Ontbreekt er één of is die onzeker, dan wordt er niets verstuurd. Op Vital Pet en onbekende luchtreinigers worden de opdrachten afgeleid van de veldnaam en bevatten ze, behalve bij <span class="fn">Stille periode</span>, alleen die waarde.</li>
@@ -2068,9 +2068,9 @@ footer.lf{margin-top:36px;font-size:.9rem;color:var(--muted);border-top:1px soli
 </dl>
 <footer class="lf"><p>Gebruikershandleiding: <a href="../README.nl.md">handleiding in het Nederlands</a> (<a href="../README.md">Engels origineel</a>).</p></footer>
 </section>
-<section class="lang" id="lang-pt" lang="pt" data-lang="pt" data-revision="0.9.18" data-skip="Saltar para o conteúdo" data-title="Levoit Eleva X — Guia do mapeamento de funções">
+<section class="lang" id="lang-pt" lang="pt" data-lang="pt" data-revision="1.0.0" data-skip="Saltar para o conteúdo" data-title="Levoit Eleva X — Guia do mapeamento de funções">
 <h1>Mapeamento de funções (descoberta guiada), passo a passo</h1>
-<p class="rev">Revisão <span class="rev-num">0.9.18</span> · 2026-12-30</p>
+<p class="rev">Revisão <span class="rev-num">1.0.0</span> · 2026-12-31</p>
 <p class="note tnote">Tradução da página em inglês, que continua a ser o texto de referência. Texto submetido a uma revisão linguística automática; ainda não foi revisto por um falante nativo. As etiquetas da interface são as da integração em português (Portugal).</p>
 <nav class="toc" aria-labelledby="pt-toc"><h2 id="pt-toc">Índice</h2><ol>
 <li><a href="#pt-what">O que é o mapeamento de funções</a></li>
@@ -2295,7 +2295,7 @@ footer.lf{margin-top:36px;font-size:.9rem;color:var(--muted);border-top:1px soli
 <li><strong>Nunca contém:</strong> palavras-passe, tokens, o e-mail da conta, ID, nomes ou endereços dos dispositivos. Os dispositivos aparecem com pseudónimos. Cada entrada passa pelo mesmo filtro de privacidade do modo de suporte.</li>
 </ul>
 <p><strong>Transferência:</strong> abra a página do dispositivo do purificador e o menu de três pontos → <em>Descarregar dados de diagnóstico</em> (opção do próprio Home Assistant, no idioma do seu Home Assistant). Use a transferência do <em>dispositivo</em>, não a da entrada da integração, que contém o relatório de suporte. O ficheiro do dispositivo contém só o registo do mapeamento para o modelo desse purificador. O Home Assistant acrescenta as suas próprias informações de sistema (como o fuso horário e a lista de componentes personalizados): leia o ficheiro antes de o partilhar.</p>
-<p><strong>GitHub:</strong> quando o projeto for publicado, o formulário de mapeamento mostrará uma ligação para abrir um relato de problema (issue). Até lá não há ligação: envie o ficheiro em privado a quem o estiver a ajudar.</p>
+<p><strong>GitHub:</strong> o formulário de mapeamento tem uma ligação para abrir um relato no projeto. A página é pública: anexe apenas ficheiros que tenha lido.</p>
 
 <h2 id="pt-untried">Funções ainda não experimentadas no seu modelo</h2>
 <p>Algumas funções usam-se como as outras, mas ninguém as experimentou no seu modelo exato. O sensor <strong class="ui">Verificação do modelo</strong>, na página do purificador, indica qual é o seu caso:</p>
@@ -2318,7 +2318,7 @@ footer.lf{margin-top:36px;font-size:.9rem;color:var(--muted);border-top:1px soli
 <li>o registo do mapeamento, se o usou (<a href="#pt-log">secção 7</a>);</li>
 <li>o código do modelo, o que premiu e o que mostraram a app e o purificador.</li>
 </ul>
-<p><strong>Leia cada ficheiro antes de o partilhar.</strong> O projeto ainda não tem uma página pública para os relatórios: envie tudo em privado a quem o estiver a ajudar.</p>
+<p><strong>Leia cada ficheiro antes de o partilhar.</strong> Depois, abra um relato com um dos formulários do projeto. A página é pública: anexe apenas ficheiros que tenha lido.</p>
 <h3>Modelos, funções e o que foi experimentado</h3>
 <p>No EverestAir <code>LAP-EL551S-AEUR</code> foram experimentadas todas as funções da tabela. No Eleva 300X (EU) foram experimentadas também as seis funções com entidades próprias; a opção «Programado» de <span class="fn">Período silencioso</span> ainda não foi experimentada.</p>
 <div class="tw models" tabindex="0"><table>
@@ -2367,7 +2367,7 @@ footer.lf{margin-top:36px;font-size:.9rem;color:var(--muted);border-top:1px soli
 <dd>A nuvem não confirmou a alteração dentro do prazo de confirmação. Verifique a app; o comando não é reenviado. A nuvem pode estar simplesmente lenta (2–5 minutos).</dd>
 <dt>Um interruptor mapeado ou uma lista mapeada responde com um erro.</dt>
 <dd>A nuvem ainda mostra dados antigos após uma alteração recente, a leitura falhou ou está em curso um mapeamento nesse purificador. Normalmente nada foi enviado. Se a resposta se perdeu, o comando pode ter resultado: verifique a app antes de tentar de novo.</dd>
-<dt>Limites conhecidos da 0.9.18</dt>
+<dt>Limites conhecidos da 1.0.0</dt>
 <dd><ul>
 <li>Até agora só uma função foi mapeada num purificador real: <span class="fn">Arranque adaptativo</span>, num Eleva 300X. O resto só tem testes automáticos.</li>
 <li>No Eleva, o perfil automático, <span class="fn">Arranque adaptativo</span>, os modos dinâmicos e <span class="fn">Período silencioso</span> são enviados em conjunto com as definições relacionadas, copiadas de uma leitura da nuvem acabada de fazer. Se alguma faltar ou for incerta, nada é enviado. Nos Vital Pet e nos purificadores desconhecidos, os comandos são deduzidos do nome do campo e, exceto em <span class="fn">Período silencioso</span>, levam só esse valor.</li>

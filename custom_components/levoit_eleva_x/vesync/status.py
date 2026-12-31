@@ -31,6 +31,7 @@ ACCESSORY_FIELDS = (
 _SWITCH = (0, 1)
 _AIR_LEVELS = range(1, 5)
 _PERCENT = range(101)
+_DAYS = range(10_001)
 _MEASUREMENT = range(1_000_001)
 _UNKNOWN_SPEED = 255
 _TIMER = range(1439 * 60 + 1)  # seconds; the longest timer the app offers is 23 h 59 min
@@ -55,17 +56,26 @@ class Status:
     air_level: int | None = None  # 1 best, 4 worst
     filter_life: int | None = None
     carbon_filter_life: int | None = None
+    pre_filter_life: int | None = None
+    filter_remaining_days: int | None = None  # of use, not of the calendar
     child_lock: bool | None = None
     display: bool | None = None  # the setting
     display_now: bool | None = None
     light_detection: bool | None = None  # the setting
-    ambient_light: bool | None = None
+    ambient_light: bool | None = None  # as reported: on in a dark room
     mute: bool | None = None
     profile: str | None = None
     room_size: int | None = None
     angle: int | None = None
     timer_remaining: int | None = None  # seconds; the Eleva needs getTimerV2 instead
     quiet_period: str | None = None  # "off", following the "light" or "scheduled"
+
+    @property
+    def room_lit(self) -> bool | None:
+        """Unknown with light detection off: the purifier then no longer updates the reading."""
+        if self.light_detection is not True or self.ambient_light is None:
+            return None
+        return not self.ambient_light
 
 
 def parse_status(model: Model, data: dict) -> Status:
@@ -113,6 +123,8 @@ def parse_status(model: Model, data: dict) -> Status:
         air_level=number("AQLevel", _AIR_LEVELS),
         filter_life=number("filterLifePercent", _PERCENT),
         carbon_filter_life=number("carbonFilterLifePercent", _PERCENT),
+        pre_filter_life=number("preFilterLifePercent", _PERCENT),
+        filter_remaining_days=number("filterRemainDay", _DAYS),
         child_lock=switch("childLockSwitch"),
         display=switch("screenSwitch"),
         display_now=switch("screenState"),

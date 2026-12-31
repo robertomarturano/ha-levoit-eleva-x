@@ -63,3 +63,12 @@ Zu jedem PM-Wert gibt es auch einen Sensor in Worten: **PM 1.0 · Qualität**, *
 | PM 1.0 | 0–4 | 5–42 | 43–76 | ≥77 |
 | PM 2.5 | 0–5 | 6–50 | 51–90 | ≥91 |
 | PM 10 | 0–15 | 16–120 | 121–195 | ≥196 |
+
+## Vorfilter, Licht und Firmware
+
+Diese Sensoren erscheinen nur, wenn der Luftreiniger oder VeSync den Wert meldet. **Verbleibende Filtertage**, **Umgebungslicht** und **Firmware** wurden am Eleva 300X (EU) erprobt. Die App zeigt **Vorfilter-Lebensdauer** nicht an, ein Vergleich war deshalb nicht möglich.
+
+- **Vorfilter-Lebensdauer** (Eleva): wie viel Prozent nach der Berechnung von VeSync übrig sind, bis Sie sich um den Vorfilter kümmern müssen.
+- **Verbleibende Filtertage** (Eleva): die Nutzungstage, die nach der Schätzung von VeSync übrig sind. Die Zahl sinkt mit der Nutzung, nicht jeden Tag um eins.
+- **Umgebungslicht** (Eleva, EverestAir und Vital): „Licht erkannt“, wenn der Luftreiniger Licht im Raum erkennt, „Kein Licht“, wenn der Raum dunkel ist. Ist **Lichterkennung** ausgeschaltet, ist der Wert unbekannt, weil der Luftreiniger ihn nicht mehr aktualisiert. Bis eine Änderung zu sehen ist, können einige Minuten vergehen; Licht, das nur wenige Minuten brennt, wird möglicherweise nicht erkannt. Bei der Erprobung am EverestAir meldete dieser Sensor immer „Licht erkannt“, auch im Dunkeln: Verlassen Sie sich bei diesem Modell nicht darauf.
+- **Firmware**: weist Sie darauf hin, wenn VeSync eine neuere Firmware für den Luftreiniger anbietet. Hat der Luftreiniger zwei Firmwares, steht die Version der zweiten in Klammern, wie in der App. Installiert wird nichts: Aktualisieren Sie den Luftreiniger in der VeSync-App. Danach kann der Hinweis noch bis zu einem Tag stehen bleiben.

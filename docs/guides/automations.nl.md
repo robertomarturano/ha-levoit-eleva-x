@@ -83,7 +83,7 @@ actions:
       value: 120
 ```
 
-**Melding als het filter bijna op is** (op andere modellen dan de Eleva is de sensor `sensor.purifier_filter_life`):
+**Melding als het filter bijna op is** (op andere modellen dan de Eleva is de sensor `sensor.purifier_filter_life`; gebruik voor het voorfilter van de Eleva `sensor.purifier_pre_filter_life`):
 
 ```yaml
 alias: Filter bijna op

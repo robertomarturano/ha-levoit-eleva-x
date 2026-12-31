@@ -76,7 +76,7 @@ Wilt u helpen, stuur dan een rapport. Meld het ook als een functie wel werkt: zo
 3. **Lees het bestand voordat u het deelt.** Het bevat geen wachtwoorden, accountgegevens of apparaat-ID’s, maar Home Assistant voegt eigen informatie toe, zoals de tijdzone en de lijst met aangepaste componenten.
 4. Vermeld de modelcode, wat u hebt ingedrukt en wat de app en de luchtreiniger lieten zien.
 
-Maak daarna een melding met een van de [formulieren van het project](https://github.com/robertomarturano/ha-levoit-eleva-x/issues/new/choose). De pagina is openbaar: voeg alleen een bestand toe dat u hebt gelezen.
+Maak daarna een melding met een van de [formulieren van het project](https://github.com/robertomarturano/ha-levoit-eleva-x/issues/new/choose). De pagina is openbaar: voeg alleen bestanden toe die u hebt gelezen.
 
 ## Versies van Home Assistant
 

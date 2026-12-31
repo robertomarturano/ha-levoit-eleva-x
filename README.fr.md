@@ -63,7 +63,7 @@ Vos purificateurs apparaissent avec leurs entités. Celles que vous voyez, et ce
 
 Si le formulaire affiche une erreur :
 
-- **« Échec de l’authentification »** : vérifiez l’adresse et le mot de passe en vous connectant à l’application VeSync.
+- **« Échec de l’authentification »** : vérifiez l’adresse et le mot de passe en vous connectant à l’application VeSync. La validation en deux étapes n’est pas prise en charge : si elle est activée dans votre compte VeSync, désactivez-la.
 - **« Impossible de se connecter à VeSync ou limite de requêtes du cloud atteinte »** : le mot de passe est peut-être correct. Attendez quelques minutes et réessayez.
 - **« Aucun purificateur Levoit pris en charge n’a été trouvé »** : vérifiez le pays, et que le purificateur figure bien dans ce compte et dans le [tableau](docs/guides/compatibility.fr.md#modèles-et-fonctions).
 
@@ -95,7 +95,7 @@ Lors d’une mise à jour, gardez l’entrée existante : les noms, les ID d’
 - VeSync ne publie pas d’interface officielle pour cela. Un changement de son côté peut arrêter l’intégration.
 - Un changement peut mettre quelques minutes à apparaître ([pourquoi](docs/guides/settings.fr.md#actualisations-et-délai-de-confirmation)).
 - VeSync limite les requêtes de chaque compte ; l’application et l’intégration partagent cette limite.
-- Seuls les purificateurs d’air sont pris en charge. Les humidificateurs, ventilateurs, prises et autres produits VeSync sont ignorés ; l’intégration officielle VeSync les prend peut-être en charge.
+- Seuls les purificateurs d’air sont pris en charge. Les humidificateurs, ventilateurs, prises et autres produits VeSync sont ignorés ; l’intégration officielle VeSync les prend peut-être en charge. Si vous utilisez les deux avec le même compte, chaque purificateur apparaît deux fois et les requêtes des deux comptent pour la même limite. Désactiver un appareil dans l’une des deux ne réduit pas les requêtes de cette intégration.
 - Les heures de la plage silencieuse et le nettoyage automatique des modèles Vital Pet sont seulement dans l’application.
 
 ## Documentation

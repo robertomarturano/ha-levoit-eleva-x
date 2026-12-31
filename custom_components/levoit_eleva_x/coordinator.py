@@ -166,6 +166,7 @@ class PurifierCoordinator(DataUpdateCoordinator):
         self.support = None
         self.mapping = None
         self.notices = None
+        self.firmware = None
         self._offline = set()
         # Unique IDs already given to Home Assistant, one set per platform setup.
         self.known_entities: list[set[str]] = []

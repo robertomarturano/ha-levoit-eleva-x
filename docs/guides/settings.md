@@ -20,6 +20,7 @@ Open Configure → **Cloud confirmation**. There is one value to choose, the con
 
 - **Every 120 seconds** the full status of each purifier is read. The integration sets this time; it cannot be changed.
 - On the **Eleva**, on/off, mode, speed, PM and air quality index are also read every 30 seconds. A change made in the app shows within about 30 seconds. The other settings and the filters show within about 120 seconds, plus the delay of the cloud.
+- **Once a day** the integration asks VeSync whether there is a newer firmware, with one request for all the purifiers. The first one is sent five minutes after the start.
 - **Command confirmation window (seconds, 150–600)**: 240 at first. How long Home Assistant keeps showing what you asked for while the cloud catches up. If the window ends first, you see the cloud's value again. A notification names the controls concerned, and goes away by itself if the change shows up later. If you change a control and change it back before the cloud has shown the first change, wait for the end of the window: until then Home Assistant may not show a change made in the app, and on the Eleva **Enable display** may stay unavailable for a while after you switch light detection off.
 
 **Keep the window longer than the delay of your cloud.** On the EverestAir the cloud needed up to 185 seconds to show a change. With a window of 150 seconds the old mode can come back on screen for a while, although the purifier has already changed. Leave 240, or choose a higher value.

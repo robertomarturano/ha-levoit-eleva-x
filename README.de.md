@@ -63,7 +63,7 @@ Ihre Luftreiniger erscheinen mit ihren Entitäten. Welche Sie sehen und wozu sie
 
 Wenn das Formular einen Fehler zeigt:
 
-- **„Authentifizierung fehlgeschlagen“**: Prüfen Sie Adresse und Passwort, indem Sie sich in der VeSync-App anmelden.
+- **„Authentifizierung fehlgeschlagen“**: Prüfen Sie Adresse und Passwort, indem Sie sich in der VeSync-App anmelden. Die Zwei-Faktor-Authentifizierung wird nicht unterstützt: Ist sie in Ihrem VeSync-Konto eingeschaltet, schalten Sie sie aus.
 - **„Verbindung zu VeSync nicht möglich oder Anfragelimit der Cloud erreicht“**: Das Passwort kann trotzdem richtig sein. Warten Sie einige Minuten und versuchen Sie es erneut.
 - **„Kein unterstützter Levoit-Luftreiniger gefunden“**: Prüfen Sie das Land und ob der Luftreiniger in diesem Konto und in der [Tabelle](docs/guides/compatibility.de.md#modelle-und-funktionen) steht.
 
@@ -95,7 +95,7 @@ Behalten Sie beim Aktualisieren den vorhandenen Eintrag: Namen, Entitäts-IDs un
 - VeSync veröffentlicht dafür keine offizielle Schnittstelle. Eine Änderung durch VeSync kann die Integration lahmlegen.
 - Eine Änderung kann erst nach einigen Minuten erscheinen ([warum](docs/guides/settings.de.md#aktualisierungen-und-bestätigungszeitraum)).
 - VeSync begrenzt die Anfragen jedes Kontos; App und Integration teilen sich diese Grenze.
-- Nur Luftreiniger werden unterstützt. Luftbefeuchter, Ventilatoren, Steckdosen und andere VeSync-Produkte werden ignoriert; möglicherweise unterstützt sie die offizielle VeSync-Integration.
+- Nur Luftreiniger werden unterstützt. Luftbefeuchter, Ventilatoren, Steckdosen und andere VeSync-Produkte werden ignoriert; möglicherweise unterstützt sie die offizielle VeSync-Integration. Wenn Sie beide Integrationen mit demselben Konto verwenden, erscheint jeder Luftreiniger zweimal, und die Anfragen beider zählen für dasselbe Limit. Ein Gerät in einer der beiden zu deaktivieren, verringert die Anfragen dieser Integration nicht.
 - Die Zeiten der Ruhezeit und die automatische Reinigung der Vital-Pet-Modelle gibt es nur in der App.
 
 ## Dokumentation

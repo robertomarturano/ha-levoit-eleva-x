@@ -100,11 +100,19 @@ AIR_FIELDS = ("PM1", "PM25", "PM10", "AQI", "AQLevel")
 
 
 class ElevaState(PurifierState):
-    __slots__ = ("carbon_filter_life", "aqi", "quiet_period")
+    __slots__ = (
+        "carbon_filter_life",
+        "pre_filter_life",
+        "filter_remaining_days",
+        "aqi",
+        "quiet_period",
+    )
 
     def __init__(self, device, details, feature_map):
         super().__init__(device, details, feature_map)
         self.carbon_filter_life = None
+        self.pre_filter_life = None
+        self.filter_remaining_days = None
         self.aqi = None
         self.quiet_period = None
 
@@ -128,6 +136,7 @@ class Eleva300X(AudioMuteControl, GuardedRequests, MappedWrites, VeSyncAirBaseV2
         "native_audio",
         "raw_status",
         "raw_list_prop",
+        "room_lit",
         "_air_seen",
     )
 
@@ -147,6 +156,7 @@ class Eleva300X(AudioMuteControl, GuardedRequests, MappedWrites, VeSyncAirBaseV2
         self.native_audio = NativeAudioState()
         # Raw cloud fields for mapping: last VALID status result, this cycle's list prop.
         self.raw_status = None
+        self.room_lit = None
         self.raw_list_prop = None
         # Last air values received from each source, to tell which one moved.
         self._air_seen = {}
@@ -181,6 +191,8 @@ class Eleva300X(AudioMuteControl, GuardedRequests, MappedWrites, VeSyncAirBaseV2
         state.fan_set_level = status.level_set
         state.filter_life = status.filter_life
         state.carbon_filter_life = status.carbon_filter_life
+        state.pre_filter_life = status.pre_filter_life
+        state.filter_remaining_days = status.filter_remaining_days
         air = (status.pm1, status.pm25, status.pm10, status.aqi, status.air_level)
         self._apply_list_fields(listed_fields, dict(zip(AIR_FIELDS, air, strict=True)))
         state.child_lock = status.child_lock
@@ -192,6 +204,7 @@ class Eleva300X(AudioMuteControl, GuardedRequests, MappedWrites, VeSyncAirBaseV2
         state.display_set_status = accessory_status(status.display)
         state.light_detection_switch = accessory_status(status.light_detection)
         state.light_detection_status = accessory_status(status.ambient_light)
+        self.room_lit = status.room_lit
         state.quiet_period = status.quiet_period
         # roomSize/efficientModeTimeRemain are absent in the observed EU response.
         preference = raw.get("autoPreference")

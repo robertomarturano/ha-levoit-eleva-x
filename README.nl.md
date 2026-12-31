@@ -63,7 +63,7 @@ Uw luchtreinigers verschijnen met hun entiteiten. Welke u ziet en wat ze doen, s
 
 Toont het formulier een fout:
 
-- **“Aanmelden mislukt”**: controleer het e-mailadres en het wachtwoord door u in de VeSync-app aan te melden.
+- **“Aanmelden mislukt”**: controleer het e-mailadres en het wachtwoord door u in de VeSync-app aan te melden. Verificatie in twee stappen wordt niet ondersteund: is die in uw VeSync-account ingeschakeld, schakel die dan uit.
 - **“Kan geen verbinding maken met VeSync of de verzoeklimiet van de cloud is bereikt”**: misschien klopt het wachtwoord gewoon. Wacht enkele minuten en probeer het opnieuw.
 - **“Geen ondersteunde Levoit-luchtreiniger gevonden”**: controleer het land, en of de luchtreiniger in dit account en in de [tabel](docs/guides/compatibility.nl.md#modellen-en-functies) staat.
 
@@ -95,7 +95,7 @@ Behoud bij het bijwerken de bestaande vermelding: namen, entiteits-ID’s en ins
 - VeSync publiceert hiervoor geen officiële interface. Een wijziging aan hun kant kan de integratie stilleggen.
 - Een wijziging kan pas na enkele minuten zichtbaar zijn ([waarom](docs/guides/settings.nl.md#updates-en-bevestigingstermijn)).
 - VeSync beperkt de verzoeken van elk account; de app en de integratie delen die limiet.
-- Alleen luchtreinigers worden ondersteund. Luchtbevochtigers, ventilatoren, stekkers en andere VeSync-producten worden genegeerd; mogelijk ondersteunt de officiële VeSync-integratie ze.
+- Alleen luchtreinigers worden ondersteund. Luchtbevochtigers, ventilatoren, stekkers en andere VeSync-producten worden genegeerd; mogelijk ondersteunt de officiële VeSync-integratie ze. Als u beide integraties met hetzelfde account gebruikt, verschijnt elke luchtreiniger twee keer en tellen de verzoeken van beide mee voor dezelfde limiet. Als u in Home Assistant een apparaat van een van de twee integraties uitschakelt, doet die integratie niet minder verzoeken.
 - De tijden van de stille periode en de automatische reiniging van de Vital Pet-modellen zitten alleen in de app.
 
 ## Documentatie

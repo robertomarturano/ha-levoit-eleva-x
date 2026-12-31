@@ -83,7 +83,7 @@ actions:
       value: 120
 ```
 
-**Avviso quando il filtro è quasi esaurito** (sui modelli diversi dall’Eleva il sensore è `sensor.purifier_filter_life`):
+**Avviso quando il filtro è quasi esaurito** (sui modelli diversi dall’Eleva il sensore è `sensor.purifier_filter_life`; per il prefiltro dell’Eleva usa `sensor.purifier_pre_filter_life`):
 
 ```yaml
 alias: Filtro quasi esaurito

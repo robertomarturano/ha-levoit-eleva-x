@@ -69,14 +69,14 @@ Puedes usarlas como las demás. Si VeSync o el purificador rechaza el comando, H
 2. Inténtalo una vez más pasados unos minutos. Si el comando se rechaza de nuevo, déjalo y usa la app para esa función.
 3. Mira en la app o en el purificador si ha cambiado algo.
 
-Si quieres ayudar, envía un informe. Cuéntanos también cuándo una función va bien: así es como pasa a estar verificada.
+Si quieres ayudar, envía un informe. Cuéntanos también si una función va bien: así es como pasa a estar verificada.
 
 1. Activa el **Modo de soporte** durante el menor tiempo posible ([cómo se hace](support.es.md#modo-de-soporte)) y envía el comando una vez más.
 2. Abre Configuración → Dispositivos y servicios → Levoit Eleva X, abre el menú de tres puntos de la entrada de la integración y elige **Descargar diagnósticos**. Si has usado el [mapeo de funciones](support.es.md#mapeo-de-funciones), descarga también los diagnósticos desde la página del purificador: ese archivo contiene el registro del mapeo.
 3. **Lee el archivo antes de compartirlo.** No contiene contraseñas, datos de la cuenta ni identificadores de dispositivos, pero Home Assistant añade información propia, como la zona horaria y la lista de componentes personalizados.
 4. Añade el código del modelo, qué pulsaste y qué mostraron la app y el purificador.
 
-Después abre un informe con uno de los [formularios del proyecto](https://github.com/robertomarturano/ha-levoit-eleva-x/issues/new/choose). La página es pública: adjunta solo un archivo que hayas leído.
+Después abre una incidencia con uno de los [formularios del proyecto](https://github.com/robertomarturano/ha-levoit-eleva-x/issues/new/choose). La página es pública: adjunta solo archivos que hayas leído.
 
 ## Versiones de Home Assistant
 

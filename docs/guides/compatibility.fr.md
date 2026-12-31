@@ -76,7 +76,7 @@ Si vous voulez aider, envoyez un rapport. Signalez aussi les fonctions qui march
 3. **Lisez le fichier avant de le partager.** Il ne contient ni mot de passe, ni données du compte, ni identifiant d’appareil, mais Home Assistant ajoute ses propres informations, comme le fuseau horaire et la liste des composants personnalisés.
 4. Ajoutez le code du modèle, ce que vous avez fait, et ce qu’ont montré l’application et le purificateur.
 
-Ouvrez ensuite un signalement avec l’un des [formulaires du projet](https://github.com/robertomarturano/ha-levoit-eleva-x/issues/new/choose). La page est publique : ne joignez qu’un fichier que vous avez lu.
+Ouvrez ensuite un signalement avec l’un des [formulaires du projet](https://github.com/robertomarturano/ha-levoit-eleva-x/issues/new/choose). La page est publique : ne joignez que des fichiers que vous avez lus.
 
 ## Versions de Home Assistant
 

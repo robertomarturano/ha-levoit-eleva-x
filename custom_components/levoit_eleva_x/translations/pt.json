@@ -4,7 +4,7 @@
     "step": {
       "user": {
         "title": "Conta VeSync",
-        "description": "Adicione ao Home Assistant os purificadores Levoit já registados no VeSync. O guia do utilizador indica os modelos suportados e quais foram experimentados num purificador real. Utilize o país da sua conta.",
+        "description": "Adicione ao Home Assistant os purificadores Levoit já registados no VeSync. O guia do utilizador indica os modelos suportados e quais foram experimentados num purificador real. Utilize o país da sua conta. A verificação em dois passos não é suportada: se estiver ativada na sua conta VeSync, desative-a.",
         "data": {
           "username": "Endereço de e-mail",
           "password": "Palavra-passe",
@@ -1251,26 +1251,50 @@
       "reported_power": {
         "name": "Estado de alimentação comunicado"
       },
+      "ambient_light": {
+        "name": "Luz ambiente"
+      },
       "reported_power_lang_en": {
         "name": "Reported power"
+      },
+      "ambient_light_lang_en": {
+        "name": "Ambient light"
       },
       "reported_power_lang_it": {
         "name": "Accensione riportata"
       },
+      "ambient_light_lang_it": {
+        "name": "Luce nella stanza"
+      },
       "reported_power_lang_es": {
         "name": "Encendido notificado"
+      },
+      "ambient_light_lang_es": {
+        "name": "Luz ambiental"
       },
       "reported_power_lang_fr": {
         "name": "Alimentation signalée"
       },
+      "ambient_light_lang_fr": {
+        "name": "Lumière ambiante"
+      },
       "reported_power_lang_de": {
         "name": "Gemeldeter Einschaltzustand"
+      },
+      "ambient_light_lang_de": {
+        "name": "Umgebungslicht"
       },
       "reported_power_lang_nl": {
         "name": "Gemelde aan/uit-status"
       },
+      "ambient_light_lang_nl": {
+        "name": "Omgevingslicht"
+      },
       "reported_power_lang_pt": {
         "name": "Estado de alimentação comunicado"
+      },
+      "ambient_light_lang_pt": {
+        "name": "Luz ambiente"
       }
     },
     "sensor": {
@@ -1375,6 +1399,12 @@
           "not_verified": "Não verificado"
         }
       },
+      "filter_remaining_days": {
+        "name": "Dias restantes do filtro"
+      },
+      "pre_filter_life": {
+        "name": "Vida útil do pré-filtro"
+      },
       "filter_life_lang_en": {
         "name": "Filter life"
       },
@@ -1475,6 +1505,12 @@
           "partly_verified": "Partly verified",
           "not_verified": "Not verified"
         }
+      },
+      "filter_remaining_days_lang_en": {
+        "name": "Filter days remaining"
+      },
+      "pre_filter_life_lang_en": {
+        "name": "Pre-filter life"
       },
       "filter_life_lang_it": {
         "name": "Vita residua filtro"
@@ -1577,6 +1613,12 @@
           "not_verified": "Non verificato"
         }
       },
+      "filter_remaining_days_lang_it": {
+        "name": "Giorni residui filtro"
+      },
+      "pre_filter_life_lang_it": {
+        "name": "Vita residua prefiltro"
+      },
       "filter_life_lang_es": {
         "name": "Vida útil del filtro"
       },
@@ -1677,6 +1719,12 @@
           "partly_verified": "Verificado en parte",
           "not_verified": "No verificado"
         }
+      },
+      "filter_remaining_days_lang_es": {
+        "name": "Días restantes del filtro"
+      },
+      "pre_filter_life_lang_es": {
+        "name": "Vida útil del prefiltro"
       },
       "filter_life_lang_fr": {
         "name": "Durée de vie du filtre"
@@ -1779,6 +1827,12 @@
           "not_verified": "Non vérifié"
         }
       },
+      "filter_remaining_days_lang_fr": {
+        "name": "Jours restants du filtre"
+      },
+      "pre_filter_life_lang_fr": {
+        "name": "Durée de vie du préfiltre"
+      },
       "filter_life_lang_de": {
         "name": "Filterlebensdauer"
       },
@@ -1879,6 +1933,12 @@
           "partly_verified": "Teilweise geprüft",
           "not_verified": "Nicht geprüft"
         }
+      },
+      "filter_remaining_days_lang_de": {
+        "name": "Verbleibende Filtertage"
+      },
+      "pre_filter_life_lang_de": {
+        "name": "Vorfilter-Lebensdauer"
       },
       "filter_life_lang_nl": {
         "name": "Levensduur filter"
@@ -1981,6 +2041,12 @@
           "not_verified": "Niet geverifieerd"
         }
       },
+      "filter_remaining_days_lang_nl": {
+        "name": "Resterende filterdagen"
+      },
+      "pre_filter_life_lang_nl": {
+        "name": "Levensduur voorfilter"
+      },
       "filter_life_lang_pt": {
         "name": "Vida útil do filtro"
       },
@@ -2081,6 +2147,12 @@
           "partly_verified": "Verificado em parte",
           "not_verified": "Não verificado"
         }
+      },
+      "filter_remaining_days_lang_pt": {
+        "name": "Dias restantes do filtro"
+      },
+      "pre_filter_life_lang_pt": {
+        "name": "Vida útil do pré-filtro"
       }
     },
     "switch": {
@@ -3521,26 +3593,50 @@
       "release_check": {
         "name": "Atualização do Levoit Eleva X"
       },
+      "firmware": {
+        "name": "Firmware"
+      },
       "release_check_lang_en": {
         "name": "Levoit Eleva X update"
+      },
+      "firmware_lang_en": {
+        "name": "Firmware"
       },
       "release_check_lang_it": {
         "name": "Aggiornamento Levoit Eleva X"
       },
+      "firmware_lang_it": {
+        "name": "Firmware"
+      },
       "release_check_lang_es": {
         "name": "Actualización de Levoit Eleva X"
+      },
+      "firmware_lang_es": {
+        "name": "Firmware"
       },
       "release_check_lang_fr": {
         "name": "Mise à jour de Levoit Eleva X"
       },
+      "firmware_lang_fr": {
+        "name": "Firmware"
+      },
       "release_check_lang_de": {
         "name": "Update für Levoit Eleva X"
+      },
+      "firmware_lang_de": {
+        "name": "Firmware"
       },
       "release_check_lang_nl": {
         "name": "Update van Levoit Eleva X"
       },
+      "firmware_lang_nl": {
+        "name": "Firmware"
+      },
       "release_check_lang_pt": {
         "name": "Atualização do Levoit Eleva X"
+      },
+      "firmware_lang_pt": {
+        "name": "Firmware"
       }
     }
   },

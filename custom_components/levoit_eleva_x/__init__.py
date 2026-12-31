@@ -19,6 +19,7 @@ from .coordinator import (
     async_sync_unknown_issues,
     create_client,
 )
+from .firmware import DATA_FIRMWARE, FirmwareCheck
 from .frontend import async_setup_timer_frontend
 from .localization import localized_key
 from .mapping import MappingController
@@ -71,9 +72,11 @@ async def async_setup_entry(hass: HomeAssistant, entry: PurifierConfigEntry) -> 
     coordinator.mapping = await MappingController.async_setup(hass, entry, coordinator)
     entry.async_on_unload(coordinator.mapping.async_unload)
     coordinator.notices = await UnconfirmedNotices.async_setup(hass, entry, client)
+    coordinator.firmware = FirmwareCheck(hass, entry, coordinator)
     entry.runtime_data = coordinator
     await hass.config_entries.async_forward_entry_setups(entry, PLATFORMS)
     await async_setup_timer_frontend(hass, entry)
+    coordinator.firmware.async_start()
     return True
 
 
@@ -88,6 +91,7 @@ async def async_unload_entry(hass: HomeAssistant, entry: PurifierConfigEntry) ->
 
 async def async_remove_entry(hass: HomeAssistant, entry: PurifierConfigEntry) -> None:
     hass.data.get(DATA_WRITTEN, {}).pop(entry.entry_id, None)
+    hass.data.get(DATA_FIRMWARE, {}).pop(entry.entry_id, None)
     async_dismiss_notices(hass, entry)
     await async_remove_support_store(hass, entry.entry_id)
     await async_remove_mapping_store(hass, entry.entry_id)

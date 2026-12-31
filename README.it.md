@@ -63,7 +63,7 @@ I tuoi purificatori compaiono con le loro entità. Quali vedi, e a che cosa serv
 
 Se il modulo mostra un errore:
 
-- **«Accesso non riuscito»**: controlla indirizzo e password provando ad accedere all’app VeSync.
+- **«Accesso non riuscito»**: controlla indirizzo e password provando ad accedere all’app VeSync. La verifica in due passaggi non è supportata: se è attiva nel tuo account VeSync, disattivala.
 - **«Impossibile connettersi a VeSync o limite di richieste raggiunto»**: la password può essere giusta. Aspetta qualche minuto e riprova.
 - **«Nessun purificatore Levoit supportato trovato»**: controlla il paese, e che il purificatore sia in questo account e nella [tabella](docs/guides/compatibility.it.md#modelli-e-funzioni).
 
@@ -95,7 +95,7 @@ Quando aggiorni, tieni la voce che hai già: nomi, ID delle entità e impostazio
 - VeSync non pubblica un’interfaccia ufficiale per questo. Una modifica da parte loro può fermare l’integrazione.
 - Una modifica può comparire dopo qualche minuto ([perché](docs/guides/settings.it.md#aggiornamenti-e-finestra-di-conferma)).
 - VeSync limita le richieste di ogni account; app e integrazione si dividono lo stesso limite.
-- Sono supportati solo i purificatori d’aria. Umidificatori, ventilatori, prese e altri prodotti VeSync vengono ignorati; può darsi che li supporti l’integrazione ufficiale VeSync.
+- Sono supportati solo i purificatori d’aria. Umidificatori, ventilatori, prese e altri prodotti VeSync vengono ignorati; può darsi che li supporti l’integrazione ufficiale VeSync. Se usi entrambe con lo stesso account, ogni purificatore compare due volte e le richieste di tutte e due contano per lo stesso limite. Disabilitare un dispositivo in una delle due non riduce le richieste di quell’integrazione.
 - Gli orari della fascia silenziosa e la pulizia automatica dei modelli Vital Pet sono solo nell’app.
 
 ## Documentazione

@@ -63,7 +63,7 @@ Your purifiers appear with their entities. Which ones you see, and what each doe
 
 If the form shows an error:
 
-- **“Authentication failed”**: check the address and the password by signing in to the VeSync app.
+- **“Authentication failed”**: check the address and the password by signing in to the VeSync app. Two-step verification is not supported: if it is on in your VeSync account, turn it off.
 - **“Cannot connect to VeSync or cloud rate limit reached”**: the password may be right. Wait some minutes and try again.
 - **“No supported Levoit purifier found”**: check the country, and that the purifier is in this account and in the [table](docs/guides/compatibility.md#models-and-functions).
 
@@ -95,7 +95,7 @@ When you update, keep the existing entry: names, entity IDs and settings stay. A
 - VeSync publishes no official interface for this. A change on their side can stop the integration.
 - A change can take some minutes to show ([why](docs/guides/settings.md#updates-and-confirmation-window)).
 - VeSync limits the requests of each account; the app and the integration share the limit.
-- Only air purifiers are supported. Humidifiers, fans, plugs and other VeSync products are ignored; the official VeSync integration may support them.
+- Only air purifiers are supported. Humidifiers, fans, plugs and other VeSync products are ignored; the official VeSync integration may support them. If you use both with the same account, each purifier appears twice and the requests of both count towards the same limit. Disabling a device in one of them does not reduce the requests of that integration.
 - The times of the quiet period and the automatic cleaning of the Vital Pet models are only in the app.
 
 ## Documentation

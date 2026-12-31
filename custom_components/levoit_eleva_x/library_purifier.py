@@ -84,6 +84,7 @@ class LibraryPurifierV2(GuardedRequests, VeSyncAirBaseV2):
         "native_timer",
         "eco",
         "_light_detection_reported",
+        "room_lit",
         "refused_function",
     )
     speed_selects_manual = True
@@ -98,6 +99,7 @@ class LibraryPurifierV2(GuardedRequests, VeSyncAirBaseV2):
         self.native_timer = StatusTimerState(clock=lambda: self.clock())
         self.eco = EcoSent()  # the client replaces it with the one kept over a reload
         self._light_detection_reported = False
+        self.room_lit = None
         # Set when the refused request of a command is another function than its method's.
         self.refused_function = None
 
@@ -130,6 +132,7 @@ class LibraryPurifierV2(GuardedRequests, VeSyncAirBaseV2):
         state.light_detection_switch = _device_status(status.light_detection)
         self._light_detection_reported |= status.light_detection is not None
         state.light_detection_status = _device_status(status.ambient_light)
+        self.room_lit = status.room_lit
         state.auto_preference_type = status.profile
         state.auto_room_size = status.room_size
         state.fan_rotate_angle = status.angle
