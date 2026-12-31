@@ -1,0 +1,23 @@
+# Everything is ignored until it is named here.
+/*
+!/.gitignore
+!/.gitattributes
+!/.github/
+!/README.md
+!/README.*.md
+!/CHANGELOG.md
+!/CONTRIBUTING.md
+!/DISCLAIMER.md
+!/SECURITY.md
+!/LICENSE
+!/hacs.json
+!/custom_components/
+/custom_components/*
+!/custom_components/levoit_eleva_x/
+!/docs/
+/docs/*
+!/docs/README.md
+!/docs/README.*.md
+!/docs/guides/
+!/docs/releases/
+__pycache__/

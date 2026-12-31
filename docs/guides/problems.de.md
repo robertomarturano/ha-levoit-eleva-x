@@ -1,0 +1,16 @@
+# Probleme, Datenschutz und Entfernen
+
+🇬🇧 [English](problems.md) · 🇮🇹 [Italiano](problems.it.md) · 🇪🇸 [Español](problems.es.md) · 🇫🇷 [Français](problems.fr.md) · 🇳🇱 [Nederlands](problems.nl.md) · 🇵🇹 [Português](problems.pt.md)
+
+- **Eine Steuerung springt auf den alten Wert zurück.** Die Cloud hat die Änderung nicht rechtzeitig bestätigt. Home Assistant weist Sie mit einer Benachrichtigung darauf hin. Sehen Sie in der App oder am Luftreiniger nach, bevor Sie es noch einmal versuchen, und lesen Sie [Bestätigungszeitraum](settings.de.md#aktualisierungen-und-bestätigungszeitraum).
+- **„Display aktivieren“ lässt sich nicht verwenden.** Schalten Sie die Lichterkennung aus und warten Sie einige Minuten, bis die Cloud es bestätigt. (VeSync antwortet mit Fehler 11017000, wenn das Display bei eingeschalteter Lichterkennung geändert wird.) Beim Eleva ist es auch im Schlafmodus nicht verfügbar: Wählen Sie einen anderen Modus.
+- **„Diese Funktion wurde an Ihrem Modell noch nicht erprobt“.** Siehe [Funktionen, die an Ihrem Modell noch nicht erprobt wurden](compatibility.de.md#funktionen-die-an-ihrem-modell-noch-nicht-erprobt-wurden).
+- **„Der Befehl ist fehlgeschlagen oder der Luftreiniger ist nicht verfügbar“.** Vielleicht ist der Befehl angekommen, vielleicht nicht. Sehen Sie am Luftreiniger oder in der App nach, prüfen Sie, ob er eingeschaltet und online ist, warten Sie eine Minute und versuchen Sie es dann noch einmal.
+- **Alle Entitäten sind nicht verfügbar.** Prüfen Sie in der VeSync-App, ob der Luftreiniger online ist. Startet Home Assistant, während das Internet oder VeSync nicht erreichbar ist, wartet die Integration und verbindet sich von selbst; das Passwort stimmt weiterhin.
+- **Nach einem Stromausfall ist der Luftreiniger aus.** Wenn der Strom wieder da ist, bleiben der Eleva 300X (EU) und der EverestAir aus, und ein laufender Timer geht verloren. Die Stummschaltung des Eleva bleibt, wie sie war. Der EverestAir aktiviert sein Display wieder und öffnet, wenn Sie ihn einschalten, seinen Luftauslass auf 75°, auch wenn Sie etwas anderes gewählt hatten. Andere Modelle wurden noch nicht erprobt.
+- **Ein aus dem VeSync-Konto entfernter Luftreiniger ist noch in Home Assistant.** Seine Entitäten sind nicht verfügbar. Öffnen Sie die Geräteseite und löschen Sie das Gerät über das Menü. Home Assistant lehnt das ab, solange der Luftreiniger noch im Konto steht, auch wenn er offline ist. Wenn Sie ihn wieder registrieren, erscheint er von selbst.
+- **Die VeSync-App meldet „zu viele Versuche“, oder während Support, Discovery oder Zuordnung sind alle Entitäten nicht mehr verfügbar.** Schalten Sie Support- und Discovery-Modus aus, beenden Sie eine laufende Zuordnung und verwenden Sie die App eine Weile nicht. Die Integration versucht es von selbst wieder: Laden Sie sie nicht neu und melden Sie sich nicht neu an.
+
+**Datenschutz.** Geben Sie nur die Diagnosedateien weiter und lesen Sie sie vorher. Geben Sie nie Passwörter, Zugriffstoken oder Konto- und Gerätekennungen weiter.
+
+**Entfernen.** Löschen Sie den Eintrag Levoit Eleva X unter Einstellungen → Geräte & Dienste, löschen Sie den Ordner `/config/custom_components/levoit_eleva_x` und starten Sie Home Assistant neu. Der Luftreiniger bleibt in Ihrem VeSync-Konto. Um zu einer früheren Version zurückzukehren, stellen Sie den gesicherten Ordner wieder her und starten neu.

@@ -1,0 +1,46 @@
+name: Function mapping result
+description: Send the log of a guided function mapping
+title: "[mapping] "
+labels: ["mapping-log"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        This page is public. Open every file in a text editor before you attach it: Home Assistant
+        adds its own system information (for example time zone and custom components).
+        Remove names, e-mail, addresses and anything you do not want to publish.
+  - type: input
+    id: model
+    attributes:
+      label: Exact model code
+      description: Shown as the model on the page of the purifier.
+      placeholder: "LAP-C341S-WEU"
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Integration version
+      placeholder: "1.0.0"
+    validations:
+      required: true
+  - type: textarea
+    id: result
+    attributes:
+      label: What you mapped, and what the purifier did
+    validations:
+      required: true
+  - type: upload
+    id: log
+    attributes:
+      label: Diagnostics (JSON)
+      description: Page of the purifier, Download diagnostics.
+    validations:
+      required: false
+  - type: checkboxes
+    id: privacy
+    attributes:
+      label: Privacy
+      options:
+        - label: I read what I am sending and removed personal data.
+          required: true

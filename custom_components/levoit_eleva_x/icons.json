@@ -1,0 +1,856 @@
+{
+  "entity": {
+    "button": {
+      "reauthenticate_cloud": {
+        "default": "mdi:account-key"
+      },
+      "mapping_start": {
+        "default": "mdi:play"
+      },
+      "mapping_try": {
+        "default": "mdi:send-check"
+      },
+      "mapping_confirm": {
+        "default": "mdi:check-circle"
+      },
+      "mapping_reject": {
+        "default": "mdi:close-circle"
+      },
+      "mapping_cancel": {
+        "default": "mdi:cancel"
+      },
+      "reauthenticate_cloud_lang_en": {
+        "default": "mdi:account-key"
+      },
+      "reauthenticate_cloud_lang_it": {
+        "default": "mdi:account-key"
+      },
+      "reauthenticate_cloud_lang_es": {
+        "default": "mdi:account-key"
+      },
+      "reauthenticate_cloud_lang_fr": {
+        "default": "mdi:account-key"
+      },
+      "reauthenticate_cloud_lang_de": {
+        "default": "mdi:account-key"
+      },
+      "reauthenticate_cloud_lang_nl": {
+        "default": "mdi:account-key"
+      },
+      "reauthenticate_cloud_lang_pt": {
+        "default": "mdi:account-key"
+      },
+      "mapping_start_lang_en": {
+        "default": "mdi:play"
+      },
+      "mapping_start_lang_it": {
+        "default": "mdi:play"
+      },
+      "mapping_start_lang_es": {
+        "default": "mdi:play"
+      },
+      "mapping_start_lang_fr": {
+        "default": "mdi:play"
+      },
+      "mapping_start_lang_de": {
+        "default": "mdi:play"
+      },
+      "mapping_start_lang_nl": {
+        "default": "mdi:play"
+      },
+      "mapping_start_lang_pt": {
+        "default": "mdi:play"
+      },
+      "mapping_try_lang_en": {
+        "default": "mdi:send-check"
+      },
+      "mapping_try_lang_it": {
+        "default": "mdi:send-check"
+      },
+      "mapping_try_lang_es": {
+        "default": "mdi:send-check"
+      },
+      "mapping_try_lang_fr": {
+        "default": "mdi:send-check"
+      },
+      "mapping_try_lang_de": {
+        "default": "mdi:send-check"
+      },
+      "mapping_try_lang_nl": {
+        "default": "mdi:send-check"
+      },
+      "mapping_try_lang_pt": {
+        "default": "mdi:send-check"
+      },
+      "mapping_confirm_lang_en": {
+        "default": "mdi:check-circle"
+      },
+      "mapping_confirm_lang_it": {
+        "default": "mdi:check-circle"
+      },
+      "mapping_confirm_lang_es": {
+        "default": "mdi:check-circle"
+      },
+      "mapping_confirm_lang_fr": {
+        "default": "mdi:check-circle"
+      },
+      "mapping_confirm_lang_de": {
+        "default": "mdi:check-circle"
+      },
+      "mapping_confirm_lang_nl": {
+        "default": "mdi:check-circle"
+      },
+      "mapping_confirm_lang_pt": {
+        "default": "mdi:check-circle"
+      },
+      "mapping_reject_lang_en": {
+        "default": "mdi:close-circle"
+      },
+      "mapping_reject_lang_it": {
+        "default": "mdi:close-circle"
+      },
+      "mapping_reject_lang_es": {
+        "default": "mdi:close-circle"
+      },
+      "mapping_reject_lang_fr": {
+        "default": "mdi:close-circle"
+      },
+      "mapping_reject_lang_de": {
+        "default": "mdi:close-circle"
+      },
+      "mapping_reject_lang_nl": {
+        "default": "mdi:close-circle"
+      },
+      "mapping_reject_lang_pt": {
+        "default": "mdi:close-circle"
+      },
+      "mapping_cancel_lang_en": {
+        "default": "mdi:cancel"
+      },
+      "mapping_cancel_lang_it": {
+        "default": "mdi:cancel"
+      },
+      "mapping_cancel_lang_es": {
+        "default": "mdi:cancel"
+      },
+      "mapping_cancel_lang_fr": {
+        "default": "mdi:cancel"
+      },
+      "mapping_cancel_lang_de": {
+        "default": "mdi:cancel"
+      },
+      "mapping_cancel_lang_nl": {
+        "default": "mdi:cancel"
+      },
+      "mapping_cancel_lang_pt": {
+        "default": "mdi:cancel"
+      }
+    },
+    "number": {
+      "native_timer": {
+        "default": "mdi:timer-outline"
+      },
+      "native_timer_lang_en": {
+        "default": "mdi:timer-outline"
+      },
+      "native_timer_lang_it": {
+        "default": "mdi:timer-outline"
+      },
+      "native_timer_lang_es": {
+        "default": "mdi:timer-outline"
+      },
+      "native_timer_lang_fr": {
+        "default": "mdi:timer-outline"
+      },
+      "native_timer_lang_de": {
+        "default": "mdi:timer-outline"
+      },
+      "native_timer_lang_nl": {
+        "default": "mdi:timer-outline"
+      },
+      "native_timer_lang_pt": {
+        "default": "mdi:timer-outline"
+      }
+    },
+    "select": {
+      "fan_angle": {
+        "default": "mdi:angle-acute"
+      },
+      "quiet_period": {
+        "default": "mdi:weather-night"
+      },
+      "auto_profile": {
+        "default": "mdi:tune-variant"
+      },
+      "ring_brightness": {
+        "default": "mdi:circle-outline"
+      },
+      "fan_angle_lang_en": {
+        "default": "mdi:angle-acute"
+      },
+      "fan_angle_lang_it": {
+        "default": "mdi:angle-acute"
+      },
+      "fan_angle_lang_es": {
+        "default": "mdi:angle-acute"
+      },
+      "fan_angle_lang_fr": {
+        "default": "mdi:angle-acute"
+      },
+      "fan_angle_lang_de": {
+        "default": "mdi:angle-acute"
+      },
+      "fan_angle_lang_nl": {
+        "default": "mdi:angle-acute"
+      },
+      "fan_angle_lang_pt": {
+        "default": "mdi:angle-acute"
+      },
+      "quiet_period_lang_en": {
+        "default": "mdi:weather-night"
+      },
+      "quiet_period_lang_it": {
+        "default": "mdi:weather-night"
+      },
+      "quiet_period_lang_es": {
+        "default": "mdi:weather-night"
+      },
+      "quiet_period_lang_fr": {
+        "default": "mdi:weather-night"
+      },
+      "quiet_period_lang_de": {
+        "default": "mdi:weather-night"
+      },
+      "quiet_period_lang_nl": {
+        "default": "mdi:weather-night"
+      },
+      "quiet_period_lang_pt": {
+        "default": "mdi:weather-night"
+      },
+      "auto_profile_lang_en": {
+        "default": "mdi:tune-variant"
+      },
+      "auto_profile_lang_it": {
+        "default": "mdi:tune-variant"
+      },
+      "auto_profile_lang_es": {
+        "default": "mdi:tune-variant"
+      },
+      "auto_profile_lang_fr": {
+        "default": "mdi:tune-variant"
+      },
+      "auto_profile_lang_de": {
+        "default": "mdi:tune-variant"
+      },
+      "auto_profile_lang_nl": {
+        "default": "mdi:tune-variant"
+      },
+      "auto_profile_lang_pt": {
+        "default": "mdi:tune-variant"
+      },
+      "ring_brightness_lang_en": {
+        "default": "mdi:circle-outline"
+      },
+      "ring_brightness_lang_it": {
+        "default": "mdi:circle-outline"
+      },
+      "ring_brightness_lang_es": {
+        "default": "mdi:circle-outline"
+      },
+      "ring_brightness_lang_fr": {
+        "default": "mdi:circle-outline"
+      },
+      "ring_brightness_lang_de": {
+        "default": "mdi:circle-outline"
+      },
+      "ring_brightness_lang_nl": {
+        "default": "mdi:circle-outline"
+      },
+      "ring_brightness_lang_pt": {
+        "default": "mdi:circle-outline"
+      }
+    },
+    "sensor": {
+      "air_quality_level": {
+        "default": "mdi:air-filter"
+      },
+      "aqi": {
+        "default": "mdi:air-filter"
+      },
+      "pm1_quality": {
+        "default": "mdi:air-filter"
+      },
+      "pm25_quality": {
+        "default": "mdi:air-filter"
+      },
+      "pm10_quality": {
+        "default": "mdi:air-filter"
+      },
+      "filter_life": {
+        "default": "mdi:hvac"
+      },
+      "hepa_filter_life": {
+        "default": "mdi:hvac"
+      },
+      "carbon_filter_life": {
+        "default": "mdi:scent"
+      },
+      "current_fan_level": {
+        "default": "mdi:fan"
+      },
+      "current_mode": {
+        "default": "mdi:state-machine"
+      },
+      "native_timer_remaining": {
+        "default": "mdi:timer-sand"
+      },
+      "native_timer_end": {
+        "default": "mdi:timer-off-outline"
+      },
+      "model_verification": {
+        "default": "mdi:check-decagram-outline"
+      },
+      "mapping_status": {
+        "default": "mdi:map-marker-path"
+      },
+      "air_quality_level_lang_en": {
+        "default": "mdi:air-filter"
+      },
+      "air_quality_level_lang_it": {
+        "default": "mdi:air-filter"
+      },
+      "air_quality_level_lang_es": {
+        "default": "mdi:air-filter"
+      },
+      "air_quality_level_lang_fr": {
+        "default": "mdi:air-filter"
+      },
+      "air_quality_level_lang_de": {
+        "default": "mdi:air-filter"
+      },
+      "air_quality_level_lang_nl": {
+        "default": "mdi:air-filter"
+      },
+      "air_quality_level_lang_pt": {
+        "default": "mdi:air-filter"
+      },
+      "aqi_lang_en": {
+        "default": "mdi:air-filter"
+      },
+      "aqi_lang_it": {
+        "default": "mdi:air-filter"
+      },
+      "aqi_lang_es": {
+        "default": "mdi:air-filter"
+      },
+      "aqi_lang_fr": {
+        "default": "mdi:air-filter"
+      },
+      "aqi_lang_de": {
+        "default": "mdi:air-filter"
+      },
+      "aqi_lang_nl": {
+        "default": "mdi:air-filter"
+      },
+      "aqi_lang_pt": {
+        "default": "mdi:air-filter"
+      },
+      "pm1_quality_lang_en": {
+        "default": "mdi:air-filter"
+      },
+      "pm1_quality_lang_it": {
+        "default": "mdi:air-filter"
+      },
+      "pm1_quality_lang_es": {
+        "default": "mdi:air-filter"
+      },
+      "pm1_quality_lang_fr": {
+        "default": "mdi:air-filter"
+      },
+      "pm1_quality_lang_de": {
+        "default": "mdi:air-filter"
+      },
+      "pm1_quality_lang_nl": {
+        "default": "mdi:air-filter"
+      },
+      "pm1_quality_lang_pt": {
+        "default": "mdi:air-filter"
+      },
+      "pm25_quality_lang_en": {
+        "default": "mdi:air-filter"
+      },
+      "pm25_quality_lang_it": {
+        "default": "mdi:air-filter"
+      },
+      "pm25_quality_lang_es": {
+        "default": "mdi:air-filter"
+      },
+      "pm25_quality_lang_fr": {
+        "default": "mdi:air-filter"
+      },
+      "pm25_quality_lang_de": {
+        "default": "mdi:air-filter"
+      },
+      "pm25_quality_lang_nl": {
+        "default": "mdi:air-filter"
+      },
+      "pm25_quality_lang_pt": {
+        "default": "mdi:air-filter"
+      },
+      "pm10_quality_lang_en": {
+        "default": "mdi:air-filter"
+      },
+      "pm10_quality_lang_it": {
+        "default": "mdi:air-filter"
+      },
+      "pm10_quality_lang_es": {
+        "default": "mdi:air-filter"
+      },
+      "pm10_quality_lang_fr": {
+        "default": "mdi:air-filter"
+      },
+      "pm10_quality_lang_de": {
+        "default": "mdi:air-filter"
+      },
+      "pm10_quality_lang_nl": {
+        "default": "mdi:air-filter"
+      },
+      "pm10_quality_lang_pt": {
+        "default": "mdi:air-filter"
+      },
+      "filter_life_lang_en": {
+        "default": "mdi:hvac"
+      },
+      "filter_life_lang_it": {
+        "default": "mdi:hvac"
+      },
+      "filter_life_lang_es": {
+        "default": "mdi:hvac"
+      },
+      "filter_life_lang_fr": {
+        "default": "mdi:hvac"
+      },
+      "filter_life_lang_de": {
+        "default": "mdi:hvac"
+      },
+      "filter_life_lang_nl": {
+        "default": "mdi:hvac"
+      },
+      "filter_life_lang_pt": {
+        "default": "mdi:hvac"
+      },
+      "hepa_filter_life_lang_en": {
+        "default": "mdi:hvac"
+      },
+      "hepa_filter_life_lang_it": {
+        "default": "mdi:hvac"
+      },
+      "hepa_filter_life_lang_es": {
+        "default": "mdi:hvac"
+      },
+      "hepa_filter_life_lang_fr": {
+        "default": "mdi:hvac"
+      },
+      "hepa_filter_life_lang_de": {
+        "default": "mdi:hvac"
+      },
+      "hepa_filter_life_lang_nl": {
+        "default": "mdi:hvac"
+      },
+      "hepa_filter_life_lang_pt": {
+        "default": "mdi:hvac"
+      },
+      "carbon_filter_life_lang_en": {
+        "default": "mdi:scent"
+      },
+      "carbon_filter_life_lang_it": {
+        "default": "mdi:scent"
+      },
+      "carbon_filter_life_lang_es": {
+        "default": "mdi:scent"
+      },
+      "carbon_filter_life_lang_fr": {
+        "default": "mdi:scent"
+      },
+      "carbon_filter_life_lang_de": {
+        "default": "mdi:scent"
+      },
+      "carbon_filter_life_lang_nl": {
+        "default": "mdi:scent"
+      },
+      "carbon_filter_life_lang_pt": {
+        "default": "mdi:scent"
+      },
+      "current_fan_level_lang_en": {
+        "default": "mdi:fan"
+      },
+      "current_fan_level_lang_it": {
+        "default": "mdi:fan"
+      },
+      "current_fan_level_lang_es": {
+        "default": "mdi:fan"
+      },
+      "current_fan_level_lang_fr": {
+        "default": "mdi:fan"
+      },
+      "current_fan_level_lang_de": {
+        "default": "mdi:fan"
+      },
+      "current_fan_level_lang_nl": {
+        "default": "mdi:fan"
+      },
+      "current_fan_level_lang_pt": {
+        "default": "mdi:fan"
+      },
+      "current_mode_lang_en": {
+        "default": "mdi:state-machine"
+      },
+      "current_mode_lang_it": {
+        "default": "mdi:state-machine"
+      },
+      "current_mode_lang_es": {
+        "default": "mdi:state-machine"
+      },
+      "current_mode_lang_fr": {
+        "default": "mdi:state-machine"
+      },
+      "current_mode_lang_de": {
+        "default": "mdi:state-machine"
+      },
+      "current_mode_lang_nl": {
+        "default": "mdi:state-machine"
+      },
+      "current_mode_lang_pt": {
+        "default": "mdi:state-machine"
+      },
+      "native_timer_remaining_lang_en": {
+        "default": "mdi:timer-sand"
+      },
+      "native_timer_remaining_lang_it": {
+        "default": "mdi:timer-sand"
+      },
+      "native_timer_remaining_lang_es": {
+        "default": "mdi:timer-sand"
+      },
+      "native_timer_remaining_lang_fr": {
+        "default": "mdi:timer-sand"
+      },
+      "native_timer_remaining_lang_de": {
+        "default": "mdi:timer-sand"
+      },
+      "native_timer_remaining_lang_nl": {
+        "default": "mdi:timer-sand"
+      },
+      "native_timer_remaining_lang_pt": {
+        "default": "mdi:timer-sand"
+      },
+      "native_timer_end_lang_en": {
+        "default": "mdi:timer-off-outline"
+      },
+      "native_timer_end_lang_it": {
+        "default": "mdi:timer-off-outline"
+      },
+      "native_timer_end_lang_es": {
+        "default": "mdi:timer-off-outline"
+      },
+      "native_timer_end_lang_fr": {
+        "default": "mdi:timer-off-outline"
+      },
+      "native_timer_end_lang_de": {
+        "default": "mdi:timer-off-outline"
+      },
+      "native_timer_end_lang_nl": {
+        "default": "mdi:timer-off-outline"
+      },
+      "native_timer_end_lang_pt": {
+        "default": "mdi:timer-off-outline"
+      },
+      "model_verification_lang_en": {
+        "default": "mdi:check-decagram-outline"
+      },
+      "model_verification_lang_it": {
+        "default": "mdi:check-decagram-outline"
+      },
+      "model_verification_lang_es": {
+        "default": "mdi:check-decagram-outline"
+      },
+      "model_verification_lang_fr": {
+        "default": "mdi:check-decagram-outline"
+      },
+      "model_verification_lang_de": {
+        "default": "mdi:check-decagram-outline"
+      },
+      "model_verification_lang_nl": {
+        "default": "mdi:check-decagram-outline"
+      },
+      "model_verification_lang_pt": {
+        "default": "mdi:check-decagram-outline"
+      },
+      "mapping_status_lang_en": {
+        "default": "mdi:map-marker-path"
+      },
+      "mapping_status_lang_it": {
+        "default": "mdi:map-marker-path"
+      },
+      "mapping_status_lang_es": {
+        "default": "mdi:map-marker-path"
+      },
+      "mapping_status_lang_fr": {
+        "default": "mdi:map-marker-path"
+      },
+      "mapping_status_lang_de": {
+        "default": "mdi:map-marker-path"
+      },
+      "mapping_status_lang_nl": {
+        "default": "mdi:map-marker-path"
+      },
+      "mapping_status_lang_pt": {
+        "default": "mdi:map-marker-path"
+      }
+    },
+    "switch": {
+      "adaptive_start": {
+        "default": "mdi:rocket-launch-outline"
+      },
+      "dynamic_manual": {
+        "default": "mdi:hand-back-right-outline"
+      },
+      "dynamic_sleep": {
+        "default": "mdi:power-sleep"
+      },
+      "child_lock": {
+        "default": "mdi:gesture-tap",
+        "state": {
+          "on": "mdi:gesture-tap-hold"
+        }
+      },
+      "light_detection": {
+        "default": "mdi:lightbulb-outline",
+        "state": {
+          "on": "mdi:lightbulb-auto"
+        }
+      },
+      "audio_mute": {
+        "default": "mdi:volume-off",
+        "state": {
+          "off": "mdi:volume-high"
+        }
+      },
+      "adaptive_start_lang_en": {
+        "default": "mdi:rocket-launch-outline"
+      },
+      "adaptive_start_lang_it": {
+        "default": "mdi:rocket-launch-outline"
+      },
+      "adaptive_start_lang_es": {
+        "default": "mdi:rocket-launch-outline"
+      },
+      "adaptive_start_lang_fr": {
+        "default": "mdi:rocket-launch-outline"
+      },
+      "adaptive_start_lang_de": {
+        "default": "mdi:rocket-launch-outline"
+      },
+      "adaptive_start_lang_nl": {
+        "default": "mdi:rocket-launch-outline"
+      },
+      "adaptive_start_lang_pt": {
+        "default": "mdi:rocket-launch-outline"
+      },
+      "dynamic_manual_lang_en": {
+        "default": "mdi:hand-back-right-outline"
+      },
+      "dynamic_manual_lang_it": {
+        "default": "mdi:hand-back-right-outline"
+      },
+      "dynamic_manual_lang_es": {
+        "default": "mdi:hand-back-right-outline"
+      },
+      "dynamic_manual_lang_fr": {
+        "default": "mdi:hand-back-right-outline"
+      },
+      "dynamic_manual_lang_de": {
+        "default": "mdi:hand-back-right-outline"
+      },
+      "dynamic_manual_lang_nl": {
+        "default": "mdi:hand-back-right-outline"
+      },
+      "dynamic_manual_lang_pt": {
+        "default": "mdi:hand-back-right-outline"
+      },
+      "dynamic_sleep_lang_en": {
+        "default": "mdi:power-sleep"
+      },
+      "dynamic_sleep_lang_it": {
+        "default": "mdi:power-sleep"
+      },
+      "dynamic_sleep_lang_es": {
+        "default": "mdi:power-sleep"
+      },
+      "dynamic_sleep_lang_fr": {
+        "default": "mdi:power-sleep"
+      },
+      "dynamic_sleep_lang_de": {
+        "default": "mdi:power-sleep"
+      },
+      "dynamic_sleep_lang_nl": {
+        "default": "mdi:power-sleep"
+      },
+      "dynamic_sleep_lang_pt": {
+        "default": "mdi:power-sleep"
+      },
+      "child_lock_lang_en": {
+        "default": "mdi:gesture-tap",
+        "state": {
+          "on": "mdi:gesture-tap-hold"
+        }
+      },
+      "child_lock_lang_it": {
+        "default": "mdi:gesture-tap",
+        "state": {
+          "on": "mdi:gesture-tap-hold"
+        }
+      },
+      "child_lock_lang_es": {
+        "default": "mdi:gesture-tap",
+        "state": {
+          "on": "mdi:gesture-tap-hold"
+        }
+      },
+      "child_lock_lang_fr": {
+        "default": "mdi:gesture-tap",
+        "state": {
+          "on": "mdi:gesture-tap-hold"
+        }
+      },
+      "child_lock_lang_de": {
+        "default": "mdi:gesture-tap",
+        "state": {
+          "on": "mdi:gesture-tap-hold"
+        }
+      },
+      "child_lock_lang_nl": {
+        "default": "mdi:gesture-tap",
+        "state": {
+          "on": "mdi:gesture-tap-hold"
+        }
+      },
+      "child_lock_lang_pt": {
+        "default": "mdi:gesture-tap",
+        "state": {
+          "on": "mdi:gesture-tap-hold"
+        }
+      },
+      "light_detection_lang_en": {
+        "default": "mdi:lightbulb-outline",
+        "state": {
+          "on": "mdi:lightbulb-auto"
+        }
+      },
+      "light_detection_lang_it": {
+        "default": "mdi:lightbulb-outline",
+        "state": {
+          "on": "mdi:lightbulb-auto"
+        }
+      },
+      "light_detection_lang_es": {
+        "default": "mdi:lightbulb-outline",
+        "state": {
+          "on": "mdi:lightbulb-auto"
+        }
+      },
+      "light_detection_lang_fr": {
+        "default": "mdi:lightbulb-outline",
+        "state": {
+          "on": "mdi:lightbulb-auto"
+        }
+      },
+      "light_detection_lang_de": {
+        "default": "mdi:lightbulb-outline",
+        "state": {
+          "on": "mdi:lightbulb-auto"
+        }
+      },
+      "light_detection_lang_nl": {
+        "default": "mdi:lightbulb-outline",
+        "state": {
+          "on": "mdi:lightbulb-auto"
+        }
+      },
+      "light_detection_lang_pt": {
+        "default": "mdi:lightbulb-outline",
+        "state": {
+          "on": "mdi:lightbulb-auto"
+        }
+      },
+      "audio_mute_lang_en": {
+        "default": "mdi:volume-off",
+        "state": {
+          "off": "mdi:volume-high"
+        }
+      },
+      "audio_mute_lang_it": {
+        "default": "mdi:volume-off",
+        "state": {
+          "off": "mdi:volume-high"
+        }
+      },
+      "audio_mute_lang_es": {
+        "default": "mdi:volume-off",
+        "state": {
+          "off": "mdi:volume-high"
+        }
+      },
+      "audio_mute_lang_fr": {
+        "default": "mdi:volume-off",
+        "state": {
+          "off": "mdi:volume-high"
+        }
+      },
+      "audio_mute_lang_de": {
+        "default": "mdi:volume-off",
+        "state": {
+          "off": "mdi:volume-high"
+        }
+      },
+      "audio_mute_lang_nl": {
+        "default": "mdi:volume-off",
+        "state": {
+          "off": "mdi:volume-high"
+        }
+      },
+      "audio_mute_lang_pt": {
+        "default": "mdi:volume-off",
+        "state": {
+          "off": "mdi:volume-high"
+        }
+      }
+    },
+    "update": {
+      "release_check": {
+        "default": "mdi:update"
+      },
+      "release_check_lang_en": {
+        "default": "mdi:update"
+      },
+      "release_check_lang_it": {
+        "default": "mdi:update"
+      },
+      "release_check_lang_es": {
+        "default": "mdi:update"
+      },
+      "release_check_lang_fr": {
+        "default": "mdi:update"
+      },
+      "release_check_lang_de": {
+        "default": "mdi:update"
+      },
+      "release_check_lang_nl": {
+        "default": "mdi:update"
+      },
+      "release_check_lang_pt": {
+        "default": "mdi:update"
+      }
+    }
+  }
+}

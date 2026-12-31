@@ -1,0 +1,762 @@
+{
+  "version": 1,
+  "functions": [
+    {
+      "id": "power",
+      "names": {
+        "en": "Power",
+        "it": "Accensione",
+        "es": "Encendido",
+        "fr": "Alimentation",
+        "de": "Ein/Aus",
+        "nl": "Aan/uit",
+        "pt": "Ligar/desligar"
+      },
+      "translated": [
+        "es",
+        "fr",
+        "de",
+        "nl",
+        "pt"
+      ],
+      "type": "switch",
+      "values": {},
+      "fields": {},
+      "commands": [],
+      "not_mappable_on": [
+        "*"
+      ],
+      "notes": "Supported natively; never mapped."
+    },
+    {
+      "id": "mode",
+      "names": {
+        "en": "Mode",
+        "it": "Modalità",
+        "es": "Modo",
+        "fr": "Mode",
+        "de": "Modus",
+        "nl": "Modus",
+        "pt": "Modo"
+      },
+      "translated": [
+        "es",
+        "fr",
+        "de",
+        "nl",
+        "pt"
+      ],
+      "type": "select",
+      "values": {},
+      "fields": {},
+      "commands": [],
+      "not_mappable_on": [
+        "*"
+      ],
+      "notes": "Supported natively; never mapped."
+    },
+    {
+      "id": "fan_level",
+      "names": {
+        "en": "Fan level",
+        "it": "Velocità",
+        "es": "Velocidad",
+        "fr": "Vitesse",
+        "de": "Lüfterstufe",
+        "nl": "Ventilatorstand",
+        "pt": "Velocidade"
+      },
+      "translated": [
+        "es",
+        "fr",
+        "de",
+        "nl",
+        "pt"
+      ],
+      "type": "select",
+      "values": {},
+      "fields": {},
+      "commands": [],
+      "not_mappable_on": [
+        "*"
+      ],
+      "notes": "Supported natively; never mapped."
+    },
+    {
+      "id": "timer",
+      "names": {
+        "en": "Timer",
+        "it": "Timer",
+        "es": "Temporizador",
+        "fr": "Minuterie",
+        "de": "Timer",
+        "nl": "Timer",
+        "pt": "Temporizador"
+      },
+      "translated": [
+        "es",
+        "fr",
+        "de",
+        "nl",
+        "pt"
+      ],
+      "type": "switch",
+      "values": {},
+      "fields": {},
+      "commands": [],
+      "not_mappable_on": [
+        "*"
+      ],
+      "notes": "Supported natively (native timer); never mapped."
+    },
+    {
+      "id": "filter_info",
+      "names": {
+        "en": "Filter",
+        "it": "Filtro",
+        "es": "Filtro",
+        "fr": "Filtre",
+        "de": "Filter",
+        "nl": "Filter",
+        "pt": "Filtro"
+      },
+      "translated": [
+        "es",
+        "fr",
+        "de",
+        "nl",
+        "pt"
+      ],
+      "type": "switch",
+      "values": {},
+      "fields": {},
+      "commands": [],
+      "not_mappable_on": [
+        "*"
+      ],
+      "notes": "Read-only information; nothing to command."
+    },
+    {
+      "id": "auto_profile",
+      "names": {
+        "en": "Auto profile",
+        "it": "Profilo automatico",
+        "es": "Perfil automático",
+        "fr": "Profil automatique",
+        "de": "Automatikprofil",
+        "nl": "Automatisch profiel",
+        "pt": "Perfil automático"
+      },
+      "translated": [
+        "es",
+        "fr",
+        "de",
+        "nl",
+        "pt"
+      ],
+      "type": "select",
+      "values": {
+        "1": {
+          "en": "Daily comfort",
+          "it": "Comfort giornaliero",
+          "es": "Confort diario",
+          "fr": "Confort quotidien",
+          "de": "Täglicher Komfort",
+          "nl": "Dagelijks comfort",
+          "pt": "Conforto diário"
+        },
+        "2": {
+          "en": "Focused purification",
+          "it": "Purificazione mirata",
+          "es": "Purificación dirigida",
+          "fr": "Purification ciblée",
+          "de": "Gezielte Luftreinigung",
+          "nl": "Gerichte zuivering",
+          "pt": "Purificação direcionada"
+        },
+        "3": {
+          "en": "Advanced care",
+          "it": "Cura avanzata",
+          "es": "Cuidado avanzado",
+          "fr": "Soin avancé",
+          "de": "Erweiterte Pflege",
+          "nl": "Geavanceerde verzorging",
+          "pt": "Cuidado avançado"
+        }
+      },
+      "options": {
+        "1": "daily_comfort",
+        "2": "focused_purification",
+        "3": "advanced_care"
+      },
+      "fields": {
+        "LAP-C341S-WEU": {
+          "source": "list",
+          "path": "healthProtectMode",
+          "also_changes": [
+            "group"
+          ]
+        },
+        "family:eleva": {
+          "source": "status",
+          "path": "group",
+          "also_changes": [
+            "healthProtectMode"
+          ]
+        }
+      },
+      "commands": [
+        {
+          "method": "setHealthProtect",
+          "data": {
+            "group": 1
+          },
+          "source": "pyvesync PR #641 capture of the app on a US LAP-C341S-WUSZ; not yet verified on the EU model",
+          "value_key": "group",
+          "siblings": {
+            "manualGuardSwitch": "manualGuardSwitch",
+            "sleepGuardSwitch": "sleepGuardSwitch",
+            "standbyGuardSwitch": "standbyGuardSwitch"
+          }
+        }
+      ],
+      "not_mappable_on": [],
+      "notes": "Seen on the EU 300X: list healthProtectMode, status group mirrors it. The command carries the profile in group and always repeats the three guard switches. On the other Eleva types the status group is read, as pyvesync 3.6.0 does. Since 0.9.0 a built-in entity on the Eleva types that have it in the model table."
+    },
+    {
+      "id": "dynamic_manual",
+      "names": {
+        "en": "Dynamic manual",
+        "it": "Manuale dinamico",
+        "es": "Manual dinámico",
+        "fr": "Manuel dynamique",
+        "de": "Dynamisch manuell",
+        "nl": "Dynamisch handmatig",
+        "pt": "Manual dinâmico"
+      },
+      "translated": [
+        "es",
+        "fr",
+        "de",
+        "nl",
+        "pt"
+      ],
+      "type": "switch",
+      "values": {},
+      "fields": {
+        "family:eleva": {
+          "source": "status",
+          "path": "manualGuardSwitch",
+          "also_changes": []
+        }
+      },
+      "commands": [
+        {
+          "method": "setHealthProtect",
+          "data": {
+            "manualGuardSwitch": 1
+          },
+          "source": "pyvesync PR #641 capture of the app on a US LAP-C341S-WUSZ; not yet verified on the EU model",
+          "value_key": "manualGuardSwitch",
+          "siblings": {
+            "group": "group",
+            "sleepGuardSwitch": "sleepGuardSwitch",
+            "standbyGuardSwitch": "standbyGuardSwitch"
+          }
+        }
+      ],
+      "not_mappable_on": [],
+      "notes": "Field seen in the status. The command always carries all four setHealthProtect keys. Since 0.9.0 a built-in entity on the Eleva types that have it in the model table."
+    },
+    {
+      "id": "dynamic_sleep",
+      "names": {
+        "en": "Dynamic sleep",
+        "it": "Sonno dinamico",
+        "es": "Sueño dinámico",
+        "fr": "Sommeil dynamique",
+        "de": "Dynamischer Schlaf",
+        "nl": "Dynamische slaap",
+        "pt": "Sono dinâmico"
+      },
+      "translated": [
+        "es",
+        "fr",
+        "de",
+        "nl",
+        "pt"
+      ],
+      "type": "switch",
+      "values": {},
+      "fields": {
+        "family:eleva": {
+          "source": "status",
+          "path": "sleepGuardSwitch",
+          "also_changes": []
+        }
+      },
+      "commands": [
+        {
+          "method": "setHealthProtect",
+          "data": {
+            "sleepGuardSwitch": 1
+          },
+          "source": "pyvesync PR #641 capture of the app on a US LAP-C341S-WUSZ; not yet verified on the EU model",
+          "value_key": "sleepGuardSwitch",
+          "siblings": {
+            "group": "group",
+            "manualGuardSwitch": "manualGuardSwitch",
+            "standbyGuardSwitch": "standbyGuardSwitch"
+          }
+        }
+      ],
+      "not_mappable_on": [],
+      "notes": "Field seen in the status. The command always carries all four setHealthProtect keys. Since 0.9.0 a built-in entity on the Eleva types that have it in the model table."
+    },
+    {
+      "id": "adaptive_start",
+      "names": {
+        "en": "Adaptive start",
+        "it": "Avvio adattivo",
+        "es": "Arranque adaptativo",
+        "fr": "Démarrage adaptatif",
+        "de": "Adaptiver Start",
+        "nl": "Adaptieve start",
+        "pt": "Arranque adaptativo"
+      },
+      "translated": [
+        "es",
+        "fr",
+        "de",
+        "nl",
+        "pt"
+      ],
+      "type": "switch",
+      "values": {},
+      "fields": {
+        "family:eleva": {
+          "source": "status",
+          "path": "standbyGuardSwitch",
+          "also_changes": []
+        }
+      },
+      "commands": [
+        {
+          "method": "setHealthProtect",
+          "data": {
+            "standbyGuardSwitch": 1
+          },
+          "source": "pyvesync PR #641 capture of the app on a US LAP-C341S-WUSZ; not yet verified on the EU model",
+          "value_key": "standbyGuardSwitch",
+          "siblings": {
+            "group": "group",
+            "manualGuardSwitch": "manualGuardSwitch",
+            "sleepGuardSwitch": "sleepGuardSwitch"
+          }
+        }
+      ],
+      "not_mappable_on": [],
+      "notes": "Field seen in the status. The command always carries all four setHealthProtect keys. Since 0.9.0 a built-in entity on the Eleva types that have it in the model table."
+    },
+    {
+      "id": "quiet_period",
+      "names": {
+        "en": "Quiet period",
+        "it": "Fascia silenziosa",
+        "es": "Franja silenciosa",
+        "fr": "Plage silencieuse",
+        "de": "Ruhezeit",
+        "nl": "Stille periode",
+        "pt": "Período silencioso"
+      },
+      "translated": [
+        "es",
+        "fr",
+        "de",
+        "nl",
+        "pt"
+      ],
+      "type": "switch",
+      "values": {},
+      "fields": {
+        "family:eleva": {
+          "source": "status",
+          "path": "quietPeriod.quietPeriodSwitch",
+          "also_changes": [
+            "quietPeriod.modeIdx"
+          ]
+        }
+      },
+      "commands": [
+        {
+          "method": "setQuietPeriod",
+          "data": {
+            "quietPeriodSwitch": 1
+          },
+          "source": "pyvesync PR #641 capture of the app on a US LAP-C341S-WUSZ; not yet verified on the EU model",
+          "value_key": "quietPeriodSwitch",
+          "siblings": {
+            "modeIdx": "quietPeriod.modeIdx"
+          }
+        }
+      ],
+      "not_mappable_on": [],
+      "notes": "Seen on the EU 300X: quietPeriodSwitch 0/1; startTime/endTime (seconds since midnight, default 79200-21600) are not offered. The command is flat and repeats modeIdx. Since 0.9.0 a built-in entity on the Eleva types that have it in the model table."
+    },
+    {
+      "id": "ring_brightness",
+      "names": {
+        "en": "Light ring",
+        "it": "Anello luminoso",
+        "es": "Anillo luminoso",
+        "fr": "Anneau lumineux",
+        "de": "Leuchtring",
+        "nl": "Lichtring",
+        "pt": "Anel luminoso"
+      },
+      "translated": [
+        "es",
+        "fr",
+        "de",
+        "nl",
+        "pt"
+      ],
+      "type": "select",
+      "values": {
+        "1": {
+          "en": "Bright",
+          "it": "Luminoso",
+          "es": "Brillante",
+          "fr": "Lumineux",
+          "de": "Hell",
+          "nl": "Helder",
+          "pt": "Brilhante"
+        },
+        "2": {
+          "en": "Dimmed",
+          "it": "Attenuato",
+          "es": "Atenuado",
+          "fr": "Atténué",
+          "de": "Gedimmt",
+          "nl": "Gedimd",
+          "pt": "Atenuado"
+        }
+      },
+      "options": {
+        "1": "bright",
+        "2": "dimmed"
+      },
+      "fields": {
+        "family:eleva": {
+          "source": "status",
+          "path": "aqiLightMode",
+          "also_changes": []
+        }
+      },
+      "commands": [
+        {
+          "method": "setAqiLight",
+          "data": {
+            "mode": 1
+          },
+          "source": "pyvesync PR #641 capture of the app on a US LAP-C341S-WUSZ; not yet verified on the EU model",
+          "value_key": "mode"
+        }
+      ],
+      "not_mappable_on": [],
+      "notes": "Seen on the EU 300X: 1 bright, 2 dimmed; the app disables it while light detection is on. The command carries the value in mode. Since 0.9.0 a built-in entity on the Eleva types that have it in the model table."
+    },
+    {
+      "id": "display",
+      "names": {
+        "en": "Display",
+        "it": "Display",
+        "es": "Pantalla",
+        "fr": "Écran",
+        "de": "Display",
+        "nl": "Display",
+        "pt": "Ecrã"
+      },
+      "translated": [
+        "es",
+        "fr",
+        "de",
+        "nl",
+        "pt"
+      ],
+      "type": "switch",
+      "values": {},
+      "fields": {
+        "*": {
+          "source": "status",
+          "path": "screenSwitch",
+          "also_changes": []
+        }
+      },
+      "commands": [
+        {
+          "method": "setDisplay",
+          "data": {
+            "screenSwitch": 1
+          },
+          "source": "pyvesync 3.4.2 vesyncpurifier.VeSyncAirBaseV2.toggle_display"
+        }
+      ],
+      "not_mappable_on": [
+        "LAP-C341S-WEU"
+      ],
+      "notes": "Supported on the EU 300X; documented setDisplay may be tried on other models."
+    },
+    {
+      "id": "display_lock",
+      "names": {
+        "en": "Display lock",
+        "it": "Blocco Display",
+        "es": "Bloqueo de pantalla",
+        "fr": "Verrouillage de l’écran",
+        "de": "Displaysperre",
+        "nl": "Schermvergrendeling",
+        "pt": "Bloqueio do ecrã"
+      },
+      "translated": [
+        "es",
+        "fr",
+        "de",
+        "nl",
+        "pt"
+      ],
+      "type": "switch",
+      "values": {},
+      "fields": {
+        "*": {
+          "source": "status",
+          "path": "childLockSwitch",
+          "also_changes": []
+        }
+      },
+      "commands": [
+        {
+          "method": "setChildLock",
+          "data": {
+            "childLockSwitch": 1
+          },
+          "source": "pyvesync 3.4.2 vesyncpurifier.VeSyncAirBaseV2.toggle_child_lock"
+        }
+      ],
+      "not_mappable_on": [
+        "LAP-C341S-WEU"
+      ],
+      "notes": "Supported on the EU 300X."
+    },
+    {
+      "id": "light_detection",
+      "names": {
+        "en": "Light detection",
+        "it": "Rilevamento luce",
+        "es": "Detección de luz",
+        "fr": "Détection de lumière",
+        "de": "Lichterkennung",
+        "nl": "Lichtdetectie",
+        "pt": "Deteção de luz"
+      },
+      "translated": [
+        "es",
+        "fr",
+        "de",
+        "nl",
+        "pt"
+      ],
+      "type": "switch",
+      "values": {},
+      "fields": {
+        "*": {
+          "source": "status",
+          "path": "lightDetectionSwitch",
+          "also_changes": []
+        }
+      },
+      "commands": [
+        {
+          "method": "setLightDetection",
+          "data": {
+            "lightDetectionSwitch": 1
+          },
+          "source": "pyvesync 3.4.2 vesyncpurifier.VeSyncAirBaseV2.set_light_detection"
+        }
+      ],
+      "not_mappable_on": [
+        "LAP-C341S-WEU"
+      ],
+      "notes": "Supported on the EU 300X."
+    },
+    {
+      "id": "audio",
+      "names": {
+        "en": "Audio",
+        "it": "Audio",
+        "es": "Audio",
+        "fr": "Audio",
+        "de": "Ton",
+        "nl": "Geluid",
+        "pt": "Áudio"
+      },
+      "translated": [
+        "es",
+        "fr",
+        "de",
+        "nl",
+        "pt"
+      ],
+      "type": "switch",
+      "values": {},
+      "fields": {
+        "*": {
+          "source": "status",
+          "path": "buzzerSwitch",
+          "also_changes": []
+        }
+      },
+      "commands": [
+        {
+          "method": "setBuzzer",
+          "data": {
+            "buzzerSwitch": 1
+          },
+          "source": "accepted on hardware (Eleva native write, 1 = muted)"
+        }
+      ],
+      "not_mappable_on": [
+        "LAP-C341S-WEU"
+      ],
+      "notes": "Supported on the EU 300X (1 = muted)."
+    },
+    {
+      "id": "night_light",
+      "names": {
+        "en": "Night light",
+        "it": "Luce notturna",
+        "es": "Luz nocturna",
+        "fr": "Veilleuse",
+        "de": "Nachtlicht",
+        "nl": "Nachtlicht",
+        "pt": "Luz noturna"
+      },
+      "translated": [
+        "it",
+        "es",
+        "fr",
+        "de",
+        "nl",
+        "pt"
+      ],
+      "type": "select",
+      "values": {},
+      "fields": {
+        "*": {
+          "source": "status",
+          "path": "night_light",
+          "also_changes": []
+        }
+      },
+      "commands": [
+        {
+          "method": "setNightLight",
+          "data": {
+            "night_light": "on"
+          },
+          "source": "pyvesync 3.4.2 vesyncpurifier.VeSyncAirBypass.set_nightlight_mode"
+        }
+      ],
+      "not_mappable_on": [
+        "LAP-C201S-AUSR",
+        "LAP-C202S-WUSR",
+        "Core200S"
+      ],
+      "notes": "Controlled by pyvesync on the Core 200S family (listed in not_mappable_on); other models are unverified."
+    },
+    {
+      "id": "auto_preference",
+      "names": {
+        "en": "Auto preference",
+        "it": "Preferenza automatica",
+        "es": "Preferencia automática",
+        "fr": "Préférence automatique",
+        "de": "Automatik-Präferenz",
+        "nl": "Voorkeur automatische modus",
+        "pt": "Preferência automática"
+      },
+      "translated": [
+        "it",
+        "es",
+        "fr",
+        "de",
+        "nl",
+        "pt"
+      ],
+      "type": "select",
+      "values": {
+        "default": {
+          "en": "Default",
+          "it": "Predefinita",
+          "es": "Predeterminada",
+          "fr": "Par défaut",
+          "de": "Standard",
+          "nl": "Standaard",
+          "pt": "Predefinida"
+        },
+        "efficient": {
+          "en": "Efficient",
+          "it": "Efficiente",
+          "es": "Eficiente",
+          "fr": "Efficace",
+          "de": "Effizient",
+          "nl": "Efficiënt",
+          "pt": "Eficiente"
+        },
+        "quiet": {
+          "en": "Quiet",
+          "it": "Silenziosa",
+          "es": "Silenciosa",
+          "fr": "Silencieux",
+          "de": "Leise",
+          "nl": "Stil",
+          "pt": "Silenciosa"
+        }
+      },
+      "fields": {
+        "*": {
+          "source": "status",
+          "path": "autoPreference.autoPreferenceType",
+          "also_changes": []
+        }
+      },
+      "commands": [
+        {
+          "method": "setAutoPreference",
+          "data": {
+            "autoPreference": "default",
+            "roomSize": 600
+          },
+          "source": "pyvesync 3.4.2 vesyncpurifier.VeSyncAirBaseV2.set_auto_preference"
+        }
+      ],
+      "not_mappable_on": [
+        "Core200S",
+        "LAP-C201S-AUSR",
+        "LAP-C202S-WUSR",
+        "Core300S",
+        "Core400S",
+        "Core600S",
+        "LAP-C301S-WJP",
+        "LAP-C301S-WAAA",
+        "LAP-C401S-WJP",
+        "LAP-C401S-WUSR",
+        "LAP-C401S-WAAA",
+        "LAP-C601S-WUS",
+        "LAP-C601S-WUSR",
+        "LAP-C601S-WEU"
+      ],
+      "notes": "Controlled by pyvesync on the Core and Vital families listed; observed to answer -1 (unknown method) on the EU 300X."
+    }
+  ]
+}

@@ -1,0 +1,89 @@
+# Required Notice: Copyright © 2026 Roberto Marturano, robertomarturano.it
+# Free for noncommercial use under the PolyForm Noncommercial License 1.0.0: see LICENSE.
+# Commercial use requires the written permission of the author.
+# SPDX-License-Identifier: PolyForm-Noncommercial-1.0.0
+
+# Self-assessment against the Home Assistant Integration Quality Scale (54 rules).
+# Custom integrations have no official tier: this is not a certification.
+# Self-assessment; the evidence for each rule is kept by the maintainer.
+rules:
+  # Bronze
+  action-setup:
+    status: exempt
+    comment: The integration has no actions of its own, only those of the entity platforms.
+  appropriate-polling: done
+  brands: done
+  common-modules: done
+  config-flow-test-coverage: done
+  config-flow: done
+  dependency-transparency:
+    status: done
+    comment: >-
+      pyvesync is MIT licensed, on PyPI, built by a public workflow and tagged. The
+      requirement admits only the four tested versions instead of one, because no single
+      version suits every supported Home Assistant release.
+  docs-actions:
+    status: exempt
+    comment: The integration has no actions of its own.
+  docs-conditions:
+    status: exempt
+    comment: The integration provides no conditions.
+  docs-high-level-description: done
+  docs-installation-instructions: done
+  docs-removal-instructions: done
+  docs-triggers:
+    status: exempt
+    comment: The integration provides no triggers.
+  entity-event-setup: done
+  entity-unique-id: done
+  has-entity-name: done
+  runtime-data: done
+  test-before-configure: done
+  test-before-setup: done
+  unique-config-entry: done
+
+  # Silver
+  action-exceptions: done
+  config-entry-unloading: done
+  docs-configuration-parameters: done
+  docs-installation-parameters: done
+  entity-unavailable: done
+  integration-owner: done
+  log-when-unavailable: done
+  parallel-updates: done
+  reauthentication-flow: done
+  test-coverage: done
+
+  # Gold
+  devices: done
+  diagnostics: done
+  discovery-update-info:
+    status: exempt
+    comment: >-
+      The purifiers are controlled through the VeSync cloud. The entry holds no host or IP
+      address that a new discovery could update.
+  discovery: done
+  docs-data-update: done
+  docs-examples: done
+  docs-known-limitations: done
+  docs-supported-devices: done
+  docs-supported-functions: done
+  docs-troubleshooting: done
+  docs-use-cases: done
+  dynamic-devices: done
+  entity-category: done
+  entity-device-class: done
+  entity-disabled-by-default: done
+  entity-translations: done
+  exception-translations: done
+  icon-translations: done
+  reconfiguration-flow: done
+  repair-issues: done
+  stale-devices: done
+
+  # Platinum (not a target)
+  async-dependency: done
+  inject-websession: done
+  strict-typing:
+    status: todo
+    comment: Only part of the code has type annotations.

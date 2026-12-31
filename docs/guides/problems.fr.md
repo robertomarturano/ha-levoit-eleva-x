@@ -1,0 +1,16 @@
+# Problèmes, confidentialité et suppression
+
+🇬🇧 [English](problems.md) · 🇮🇹 [Italiano](problems.it.md) · 🇪🇸 [Español](problems.es.md) · 🇩🇪 [Deutsch](problems.de.md) · 🇳🇱 [Nederlands](problems.nl.md) · 🇵🇹 [Português](problems.pt.md)
+
+- **Une commande revient à son ancienne valeur.** Le cloud n’a pas confirmé la modification dans le délai. Home Assistant vous en avertit par une notification. Regardez l’application ou le purificateur avant de réessayer, et voyez [Délai de confirmation](settings.fr.md#actualisations-et-délai-de-confirmation).
+- **Activer l’écran ne peut pas être utilisé.** Désactivez la détection de lumière et attendez quelques minutes que le cloud le confirme. (VeSync répond par l’erreur 11017000 si l’écran est modifié alors que la détection de lumière est activée.) Sur l’Eleva, il est aussi indisponible en mode Sommeil : choisissez un autre mode.
+- **« Cette fonction n’a pas encore été essayée sur votre modèle ».** Voir [Fonctions pas encore essayées sur votre modèle](compatibility.fr.md#fonctions-pas-encore-essayées-sur-votre-modèle).
+- **« La commande a échoué ou le purificateur est indisponible ».** La commande est peut-être arrivée, ou peut-être pas. Regardez le purificateur ou l’application, vérifiez que le purificateur est allumé et en ligne, attendez une minute, puis réessayez une seule fois.
+- **Toutes les entités sont indisponibles.** Vérifiez dans l’application VeSync que le purificateur est en ligne. Si Home Assistant démarre alors qu’internet ou VeSync est injoignable, l’intégration attend et se connecte toute seule ; le mot de passe reste valable.
+- **Le purificateur est éteint après une coupure de courant.** Quand le courant revient, l’Eleva 300X (EU) et l’EverestAir restent éteints, et la minuterie en cours est perdue. L’Eleva conserve le réglage du son, coupé ou non. L’EverestAir réactive son écran et, quand vous allumez le purificateur, ouvre sa sortie d’air à 75°, même si vous aviez choisi autre chose. Les autres modèles n’ont pas été essayés.
+- **Un purificateur retiré du compte VeSync est encore dans Home Assistant.** Ses entités sont indisponibles. Ouvrez la page de l’appareil et supprimez-le depuis le menu. Home Assistant refuse tant que le compte contient encore le purificateur, même hors ligne. Si vous l’enregistrez à nouveau, il revient tout seul.
+- **L’application VeSync affiche « trop de tentatives », ou toutes les entités sont devenues indisponibles pendant l’assistance, la découverte ou le mappage.** Désactivez les modes assistance et découverte, arrêtez le mappage s’il est en cours et n’utilisez pas l’application pendant un moment. L’intégration réessaie d’elle-même : ne la rechargez pas et ne vous reconnectez pas.
+
+**Confidentialité.** Ne partagez que les fichiers de diagnostic, et lisez-les d’abord. Ne partagez jamais de mots de passe, de jetons d’accès ni d’identifiants de compte ou d’appareil.
+
+**Suppression.** Supprimez l’entrée Levoit Eleva X dans Paramètres → Appareils et services, supprimez le dossier `/config/custom_components/levoit_eleva_x` et redémarrez Home Assistant. Le purificateur reste dans votre compte VeSync. Pour revenir à une version antérieure, restaurez le dossier que vous aviez sauvegardé et redémarrez.

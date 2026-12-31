@@ -1,0 +1,33 @@
+# Required Notice: Copyright © 2026 Roberto Marturano, robertomarturano.it
+# Free for noncommercial use under the PolyForm Noncommercial License 1.0.0: see LICENSE.
+# Commercial use requires the written permission of the author.
+# SPDX-License-Identifier: PolyForm-Noncommercial-1.0.0
+
+name: Validate
+on:
+  push:
+  pull_request:
+  schedule:
+    - cron: "0 4 * * 1"
+  workflow_dispatch:
+permissions: {}
+jobs:
+  hassfest:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: home-assistant/actions/hassfest@9e9565e68f5a70d874202871f4c4064d23814235 # master
+  hacs:
+    # HACS reads only public repositories.
+    if: ${{ !github.event.repository.private }}
+    runs-on: ubuntu-latest
+    steps:
+      - uses: hacs/action@1ebf01c408f29afcb6406bd431bc98fd8cbb15aa # main
+        with:
+          category: integration
+          # The licence is noncommercial, so it is not in the list of HACS. Only this check is left out.
+          ignore: license
