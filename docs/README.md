@@ -18,7 +18,7 @@ Start from the [README](../README.md), which explains installation, limits and f
 | [Support, discovery and function mapping](guides/support.md) | Reports, unknown purifiers and new functions |
 | [Languages and automations](guides/automations.md) | Language, internal names and ready examples |
 | [Problems, privacy and removal](guides/problems.md) | What to do when something does not work, privacy and removal |
-| [Function mapping](guides/discovery-mapping.html?lang=en) | Function mapping step by step, with pictures |
+| [Function mapping](https://robertomarturano.github.io/ha-levoit-eleva-x/discovery-mapping.html?lang=en) | Function mapping step by step, with pictures |
 
 ## Versions (in English)
 

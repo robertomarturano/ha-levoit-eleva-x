@@ -35,4 +35,4 @@ Para empezar, desactiva los modos de soporte y de descubrimiento, abre Configura
 
 **Mapeos que ya tienes:** un mapeo confirmado conserva su entidad. Hay una excepción: un mapeo de la pantalla, de su bloqueo, de la detección de luz o de «Silenciar audio», en un modelo que ahora tiene su propia entidad para esa función. Ya no funciona y su antigua entidad queda como no disponible: elimínala a mano. Si habías mapeado la franja silenciosa como interruptor, el interruptor se conserva y no se añade la nueva lista **Franja silenciosa**.
 
-**Guía paso a paso**, con imágenes, en siete idiomas: [mapeo de funciones guiado](discovery-mapping.html?lang=es). Ábrela en un navegador.
+**Guía paso a paso**, con imágenes, en siete idiomas: [mapeo de funciones guiado](https://robertomarturano.github.io/ha-levoit-eleva-x/discovery-mapping.html?lang=es).

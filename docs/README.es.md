@@ -18,7 +18,7 @@ Empieza por el [README](../README.es.md), que explica la instalación, las limit
 | [Soporte, descubrimiento y mapeo de funciones](guides/support.es.md) | Informes, purificadores desconocidos y funciones nuevas |
 | [Idiomas y automatizaciones](guides/automations.es.md) | Idioma, nombres internos y ejemplos listos para usar |
 | [Problemas, privacidad y eliminación](guides/problems.es.md) | Qué hacer cuando algo no funciona, privacidad y eliminación |
-| [Mapeo de funciones](guides/discovery-mapping.html?lang=es) | El mapeo de funciones paso a paso, con imágenes |
+| [Mapeo de funciones](https://robertomarturano.github.io/ha-levoit-eleva-x/discovery-mapping.html?lang=es) | El mapeo de funciones paso a paso, con imágenes |
 
 ## Versiones (en inglés)
 

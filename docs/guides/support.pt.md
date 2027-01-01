@@ -35,4 +35,4 @@ Para começar, desative os modos de suporte e de descoberta, abra Configurar →
 
 **Mapeamentos que já tem:** um mapeamento confirmado mantém a sua entidade. Há uma exceção: um mapeamento do ecrã, do bloqueio do ecrã, da deteção de luz ou do silenciamento do áudio, num modelo que tem agora a sua própria entidade para essa função. Já não funciona e a entidade antiga fica indisponível: elimine-a à mão. Se tinha mapeado o período silencioso como interruptor, o interruptor fica e a nova lista **Período silencioso** não é acrescentada.
 
-**Guia passo a passo**, com imagens, em sete idiomas: [mapeamento de funções guiado](discovery-mapping.html?lang=pt). Abra-o num navegador.
+**Guia passo a passo**, com imagens, em sete idiomas: [mapeamento de funções guiado](https://robertomarturano.github.io/ha-levoit-eleva-x/discovery-mapping.html?lang=pt).

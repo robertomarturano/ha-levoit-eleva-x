@@ -18,7 +18,7 @@ Comincia dal [README](../README.it.md), che spiega l’installazione, i limiti e
 | [Supporto, discovery e mappatura funzioni](guides/support.it.md) | Segnalazioni, purificatori sconosciuti e funzioni nuove |
 | [Lingue e automazioni](guides/automations.it.md) | Lingua, nomi interni ed esempi pronti |
 | [Problemi, privacy e rimozione](guides/problems.it.md) | Che cosa fare quando qualcosa non funziona, privacy e rimozione |
-| [Mappatura funzioni](guides/discovery-mapping.html?lang=it) | La mappatura funzioni passo per passo, con immagini |
+| [Mappatura funzioni](https://robertomarturano.github.io/ha-levoit-eleva-x/discovery-mapping.html?lang=it) | La mappatura funzioni passo per passo, con immagini |
 
 ## Versioni (in inglese)
 

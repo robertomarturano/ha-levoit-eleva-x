@@ -35,4 +35,4 @@ Pour commencer, désactivez les modes assistance et découverte, ouvrez Configur
 
 **Mappages que vous avez déjà :** un mappage confirmé garde son entité. Il y a une exception : un mappage de l’écran, de son verrouillage, de la détection de lumière ou du son, sur un modèle qui a maintenant sa propre entité pour cette fonction. Il ne fonctionne plus et son ancienne entité reste indisponible : supprimez-la à la main. Si vous aviez mappé la plage silencieuse comme interrupteur, l’interrupteur reste et la nouvelle liste **Plage silencieuse** n’est pas ajoutée.
 
-**Guide étape par étape**, avec des illustrations, en sept langues : [mappage de fonctions guidé](discovery-mapping.html?lang=fr). Ouvrez-le dans un navigateur.
+**Guide étape par étape**, avec des illustrations, en sept langues : [mappage de fonctions guidé](https://robertomarturano.github.io/ha-levoit-eleva-x/discovery-mapping.html?lang=fr).

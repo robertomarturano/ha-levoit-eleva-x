@@ -35,4 +35,4 @@ Zet om te beginnen de ondersteunings- en discoverymodus uit, open Configureer �
 
 **Koppelingen die u al hebt:** een bevestigde koppeling houdt haar entiteit. Er is één uitzondering: een koppeling van het display, de schermvergrendeling, lichtdetectie of het dempen van het geluid, op een model dat daar nu een eigen entiteit voor heeft. Die werkt niet meer en de oude entiteit blijft “Niet beschikbaar”: verwijder die zelf. Had u de stille periode als schakelaar gekoppeld, dan blijft de schakelaar en wordt de nieuwe keuzelijst **Stille periode** niet toegevoegd.
 
-**Stap-voor-staphandleiding**, met afbeeldingen, in zeven talen: [functies koppelen met begeleiding](discovery-mapping.html?lang=nl). Open hem in een browser.
+**Stap-voor-staphandleiding**, met afbeeldingen, in zeven talen: [functies koppelen met begeleiding](https://robertomarturano.github.io/ha-levoit-eleva-x/discovery-mapping.html?lang=nl).

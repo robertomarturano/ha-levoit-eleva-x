@@ -18,7 +18,7 @@ Beginnen Sie mit der [README](../README.de.md): Sie erklärt Installation, Einsc
 | [Support, Discovery und Funktionszuordnung](guides/support.de.md) | Meldungen, unbekannte Luftreiniger und neue Funktionen |
 | [Sprachen und Automationen](guides/automations.de.md) | Sprache, interne Namen und fertige Beispiele |
 | [Probleme, Datenschutz und Entfernen](guides/problems.de.md) | Was zu tun ist, wenn etwas nicht funktioniert, Datenschutz und Entfernen |
-| [Funktionszuordnung](guides/discovery-mapping.html?lang=de) | Die Funktionszuordnung Schritt für Schritt, mit Bildern |
+| [Funktionszuordnung](https://robertomarturano.github.io/ha-levoit-eleva-x/discovery-mapping.html?lang=de) | Die Funktionszuordnung Schritt für Schritt, mit Bildern |
 
 ## Versionen (auf Englisch)
 

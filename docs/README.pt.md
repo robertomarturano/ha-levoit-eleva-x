@@ -18,7 +18,7 @@ Comece pelo [README](../README.pt.md), que explica a instalação, as limitaçõ
 | [Suporte, descoberta e mapeamento de funções](guides/support.pt.md) | Relatórios, purificadores desconhecidos e funções novas |
 | [Idiomas e automatizações](guides/automations.pt.md) | Idioma, nomes internos e exemplos prontos a usar |
 | [Problemas, privacidade e remoção](guides/problems.pt.md) | O que fazer quando algo não funciona, privacidade e remoção |
-| [Mapeamento de funções](guides/discovery-mapping.html?lang=pt) | O mapeamento de funções passo a passo, com imagens |
+| [Mapeamento de funções](https://robertomarturano.github.io/ha-levoit-eleva-x/discovery-mapping.html?lang=pt) | O mapeamento de funções passo a passo, com imagens |
 
 ## Versões (em inglês)
 

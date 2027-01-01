@@ -35,4 +35,4 @@ Per cominciare disattiva le modalità supporto e discovery, apri Configura → *
 
 **Mappature che hai già:** una mappatura confermata conserva la sua entità. C’è un’eccezione: una mappatura del display, del blocco del display, del rilevamento luce o dell’audio, su un modello che ora ha la sua entità per quella funzione. Non funziona più e la vecchia entità resta non disponibile: eliminala a mano. Se avevi mappato la fascia silenziosa come interruttore, l’interruttore resta e il nuovo elenco **Fascia silenziosa** non viene aggiunto.
 
-**Guida passo per passo**, con figure, in sette lingue: [mappatura funzioni guidata](discovery-mapping.html?lang=it). Aprila in un browser.
+**Guida passo per passo**, con figure, in sette lingue: [mappatura funzioni guidata](https://robertomarturano.github.io/ha-levoit-eleva-x/discovery-mapping.html?lang=it).

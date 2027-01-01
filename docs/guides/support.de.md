@@ -35,4 +35,4 @@ Schalten Sie zum Starten den Support- und Discovery-Modus aus, öffnen Sie Konfi
 
 **Zuordnungen, die Sie schon haben:** Eine bestätigte Zuordnung behält ihre Entität. Es gibt eine Ausnahme: eine Zuordnung von Display, Displaysperre, Lichterkennung oder Stummschaltung bei einem Modell, das dafür jetzt eine eigene Entität hat. Sie funktioniert nicht mehr, und die alte Entität ist dauerhaft nicht verfügbar: Löschen Sie sie von Hand. Haben Sie die Ruhezeit als Schalter zugeordnet, bleibt der Schalter, und die neue Liste **Ruhezeit** wird nicht hinzugefügt.
 
-**Schritt-für-Schritt-Anleitung** mit Bildern in sieben Sprachen: [geführte Funktionszuordnung](discovery-mapping.html?lang=de). Öffnen Sie sie in einem Browser.
+**Schritt-für-Schritt-Anleitung** mit Bildern in sieben Sprachen: [geführte Funktionszuordnung](https://robertomarturano.github.io/ha-levoit-eleva-x/discovery-mapping.html?lang=de).

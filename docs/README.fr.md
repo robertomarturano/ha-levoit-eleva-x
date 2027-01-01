@@ -18,7 +18,7 @@ Commencez par le [README](../README.fr.md), qui explique l’installation, les l
 | [Assistance, découverte et mappage de fonctions](guides/support.fr.md) | Signalements, purificateurs inconnus et nouvelles fonctions |
 | [Langues et automatisations](guides/automations.fr.md) | Langue, noms internes et exemples prêts à l’emploi |
 | [Problèmes, confidentialité et suppression](guides/problems.fr.md) | Que faire quand quelque chose ne fonctionne pas, confidentialité et suppression |
-| [Mappage de fonctions](guides/discovery-mapping.html?lang=fr) | Le mappage de fonctions pas à pas, avec des images |
+| [Mappage de fonctions](https://robertomarturano.github.io/ha-levoit-eleva-x/discovery-mapping.html?lang=fr) | Le mappage de fonctions pas à pas, avec des images |
 
 ## Versions (en anglais)
 

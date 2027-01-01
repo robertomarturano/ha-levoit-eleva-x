@@ -35,4 +35,4 @@ To start, switch support and discovery mode off, open Configure → **Map a func
 
 **Mappings you already have:** a confirmed mapping keeps its entity. There is one exception: a mapping of the display, the display lock, light detection or mute, on a model that now has its own entity for it. It no longer works, and its old entity stays unavailable: delete it by hand. If you had mapped the quiet period as a switch, the switch stays and the new **Quiet period** list is not added.
 
-**Step-by-step guide**, with pictures, in seven languages: [guided function mapping](discovery-mapping.html?lang=en). Open it in a browser.
+**Step-by-step guide**, with pictures, in seven languages: [guided function mapping](https://robertomarturano.github.io/ha-levoit-eleva-x/discovery-mapping.html?lang=en).

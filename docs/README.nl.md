@@ -18,7 +18,7 @@ Begin met de [README](../README.nl.md): die legt de installatie, de beperkingen 
 | [Ondersteuning, discovery en functies koppelen](guides/support.nl.md) | Meldingen, onbekende luchtreinigers en nieuwe functies |
 | [Talen en automatiseringen](guides/automations.nl.md) | Taal, interne namen en kant-en-klare voorbeelden |
 | [Problemen, privacy en verwijderen](guides/problems.nl.md) | Wat u doet als iets niet werkt, privacy en verwijderen |
-| [Functies koppelen](guides/discovery-mapping.html?lang=nl) | Functies koppelen stap voor stap, met afbeeldingen |
+| [Functies koppelen](https://robertomarturano.github.io/ha-levoit-eleva-x/discovery-mapping.html?lang=nl) | Functies koppelen stap voor stap, met afbeeldingen |
 
 ## Versies (in het Engels)
 
