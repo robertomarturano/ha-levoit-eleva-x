@@ -8,6 +8,7 @@ The first published version: [what it does, models and limits](docs/releases/1.0
 
 - **Firmware notice:** its own icon in place of the logo of the integration.
 - **Function mapping:** the page has the link to the form on GitHub, to send the log of a mapping.
+- **Support files:** in the diagnostics, in the mapping log and in the detailed log an IPv6 address could stay readable when it was cut, written with dashes or joined to other characters. Now it is hidden. No published version had this defect. Some rare forms can still stay readable: read a file before you share it. (BUG-079)
 
 ## 0.9.20
 
